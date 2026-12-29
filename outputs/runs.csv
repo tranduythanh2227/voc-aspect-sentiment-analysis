@@ -1,0 +1,5 @@
+run_id,date,model,features,gt_reviews,gt_pairs,sentiment_accuracy,sentiment_macro_f1,aspect_micro_f1,aspect_macro_f1,status,notes
+r00_hybrid_prob_fusion_v1,2026-12-29,hybrid_prob_fusion_v1,text_only_no_rating,180,304,0.7697,0.6642,0.8694,0.7022,REVERT,Initial OR-fusion + warranty keyword bug crushed Neutral CS recall (0.32)
+r01_baseline_rule,2026-12-29,baseline_rule,text_only_no_rating,180,304,0.8224,0.7697,0.8875,0.8293,BENCHMARK,Clause-level Vietnamese lexicon + inquiry rule (no ML)
+r02_tfidf_linear,2026-12-29,tfidf_linear,text_only_no_rating,180,304,0.75,0.7222,0.8494,0.6509,BENCHMARK,Word(1-2)+Char(3-5) TF-IDF + class-balanced LogisticRegression
+r03_hybrid_rule_tfidf,2026-12-29,hybrid_rule_tfidf,text_only_no_rating,180,304,0.8684,0.8473,0.8911,0.8197,KEEP,"Feature-level TF-IDF + scaled linguistic stack (text-only, no rating)"

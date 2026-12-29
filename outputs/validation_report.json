@@ -1,0 +1,392 @@
+{
+  "generated_at_utc": "2026-12-29T23:25:48.449419+00:00",
+  "cv_strategy": "5-fold StratifiedGroupKFold (groups=review_id)",
+  "leakage_check": "PASS (disjoint review_id verified across every fold; rating excluded)",
+  "ground_truth_reviews": 180,
+  "ground_truth_aspect_pairs": 304,
+  "macro_f1_gate": 0.8,
+  "selected_model": "hybrid_rule_tfidf",
+  "gate_passed": true,
+  "selected_metrics": {
+    "sentiment_accuracy": 0.8684,
+    "sentiment_macro_f1": 0.8473,
+    "sentiment_weighted_f1": 0.8683,
+    "aspect_micro_f1": 0.8911,
+    "aspect_macro_f1": 0.8197,
+    "per_sentiment": {
+      "Positive": {
+        "precision": 0.8862,
+        "recall": 0.9136,
+        "f1": 0.8997,
+        "support": 162
+      },
+      "Neutral": {
+        "precision": 0.766,
+        "recall": 0.8182,
+        "f1": 0.7912,
+        "support": 44
+      },
+      "Negative": {
+        "precision": 0.8889,
+        "recall": 0.8163,
+        "f1": 0.8511,
+        "support": 98
+      }
+    },
+    "per_aspect": {
+      "Product_Quality": {
+        "aspect_support": 152,
+        "aspect_precision": 0.9184,
+        "aspect_recall": 0.8882,
+        "aspect_f1": 0.903,
+        "sentiment_macro_f1": 0.8062
+      },
+      "Delivery_Shipping": {
+        "aspect_support": 51,
+        "aspect_precision": 0.8679,
+        "aspect_recall": 0.902,
+        "aspect_f1": 0.8846,
+        "sentiment_macro_f1": 0.6094
+      },
+      "Packaging": {
+        "aspect_support": 25,
+        "aspect_precision": 0.8929,
+        "aspect_recall": 1.0,
+        "aspect_f1": 0.9434,
+        "sentiment_macro_f1": 0.6005
+      },
+      "Price_Value": {
+        "aspect_support": 39,
+        "aspect_precision": 0.8837,
+        "aspect_recall": 0.9744,
+        "aspect_f1": 0.9268,
+        "sentiment_macro_f1": 0.6878
+      },
+      "Customer_Service": {
+        "aspect_support": 29,
+        "aspect_precision": 0.8438,
+        "aspect_recall": 0.931,
+        "aspect_f1": 0.8852,
+        "sentiment_macro_f1": 0.6491
+      },
+      "Other": {
+        "aspect_support": 8,
+        "aspect_precision": 0.375,
+        "aspect_recall": 0.375,
+        "aspect_f1": 0.375,
+        "sentiment_macro_f1": 0.4333
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Neutral",
+        "Negative"
+      ],
+      "matrix": [
+        [
+          148,
+          5,
+          9
+        ],
+        [
+          7,
+          36,
+          1
+        ],
+        [
+          12,
+          6,
+          80
+        ]
+      ]
+    }
+  },
+  "models": {
+    "baseline_rule": {
+      "sentiment_accuracy": 0.8224,
+      "sentiment_macro_f1": 0.7697,
+      "sentiment_weighted_f1": 0.8214,
+      "aspect_micro_f1": 0.8875,
+      "aspect_macro_f1": 0.8293,
+      "per_sentiment": {
+        "Positive": {
+          "precision": 0.8779,
+          "recall": 0.9321,
+          "f1": 0.9042,
+          "support": 162
+        },
+        "Neutral": {
+          "precision": 0.6,
+          "recall": 0.6818,
+          "f1": 0.6383,
+          "support": 44
+        },
+        "Negative": {
+          "precision": 0.8415,
+          "recall": 0.7041,
+          "f1": 0.7667,
+          "support": 98
+        }
+      },
+      "per_aspect": {
+        "Product_Quality": {
+          "aspect_support": 152,
+          "aspect_precision": 0.922,
+          "aspect_recall": 0.8553,
+          "aspect_f1": 0.8874,
+          "sentiment_macro_f1": 0.6319
+        },
+        "Delivery_Shipping": {
+          "aspect_support": 51,
+          "aspect_precision": 0.8475,
+          "aspect_recall": 0.9804,
+          "aspect_f1": 0.9091,
+          "sentiment_macro_f1": 0.6142
+        },
+        "Packaging": {
+          "aspect_support": 25,
+          "aspect_precision": 0.8929,
+          "aspect_recall": 1.0,
+          "aspect_f1": 0.9434,
+          "sentiment_macro_f1": 0.5712
+        },
+        "Price_Value": {
+          "aspect_support": 39,
+          "aspect_precision": 0.8864,
+          "aspect_recall": 1.0,
+          "aspect_f1": 0.9398,
+          "sentiment_macro_f1": 0.7991
+        },
+        "Customer_Service": {
+          "aspect_support": 29,
+          "aspect_precision": 0.8,
+          "aspect_recall": 0.9655,
+          "aspect_f1": 0.875,
+          "sentiment_macro_f1": 0.7867
+        },
+        "Other": {
+          "aspect_support": 8,
+          "aspect_precision": 0.3636,
+          "aspect_recall": 0.5,
+          "aspect_f1": 0.4211,
+          "sentiment_macro_f1": 0.5
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Positive",
+          "Neutral",
+          "Negative"
+        ],
+        "matrix": [
+          [
+            151,
+            5,
+            6
+          ],
+          [
+            7,
+            30,
+            7
+          ],
+          [
+            14,
+            15,
+            69
+          ]
+        ]
+      }
+    },
+    "tfidf_linear": {
+      "sentiment_accuracy": 0.75,
+      "sentiment_macro_f1": 0.7222,
+      "sentiment_weighted_f1": 0.7498,
+      "aspect_micro_f1": 0.8494,
+      "aspect_macro_f1": 0.6509,
+      "per_sentiment": {
+        "Positive": {
+          "precision": 0.8037,
+          "recall": 0.8086,
+          "f1": 0.8062,
+          "support": 162
+        },
+        "Neutral": {
+          "precision": 0.6744,
+          "recall": 0.6591,
+          "f1": 0.6667,
+          "support": 44
+        },
+        "Negative": {
+          "precision": 0.6939,
+          "recall": 0.6939,
+          "f1": 0.6939,
+          "support": 98
+        }
+      },
+      "per_aspect": {
+        "Product_Quality": {
+          "aspect_support": 152,
+          "aspect_precision": 0.8976,
+          "aspect_recall": 0.9803,
+          "aspect_f1": 0.9371,
+          "sentiment_macro_f1": 0.6642
+        },
+        "Delivery_Shipping": {
+          "aspect_support": 51,
+          "aspect_precision": 0.875,
+          "aspect_recall": 0.8235,
+          "aspect_f1": 0.8485,
+          "sentiment_macro_f1": 0.5149
+        },
+        "Packaging": {
+          "aspect_support": 25,
+          "aspect_precision": 0.9286,
+          "aspect_recall": 0.52,
+          "aspect_f1": 0.6667,
+          "sentiment_macro_f1": 0.5344
+        },
+        "Price_Value": {
+          "aspect_support": 39,
+          "aspect_precision": 0.8889,
+          "aspect_recall": 0.8205,
+          "aspect_f1": 0.8533,
+          "sentiment_macro_f1": 0.4052
+        },
+        "Customer_Service": {
+          "aspect_support": 29,
+          "aspect_precision": 0.7143,
+          "aspect_recall": 0.5172,
+          "aspect_f1": 0.6,
+          "sentiment_macro_f1": 0.3926
+        },
+        "Other": {
+          "aspect_support": 8,
+          "aspect_precision": 0.0,
+          "aspect_recall": 0.0,
+          "aspect_f1": 0.0,
+          "sentiment_macro_f1": 0.4222
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Positive",
+          "Neutral",
+          "Negative"
+        ],
+        "matrix": [
+          [
+            131,
+            6,
+            25
+          ],
+          [
+            10,
+            29,
+            5
+          ],
+          [
+            22,
+            8,
+            68
+          ]
+        ]
+      }
+    },
+    "hybrid_rule_tfidf": {
+      "sentiment_accuracy": 0.8684,
+      "sentiment_macro_f1": 0.8473,
+      "sentiment_weighted_f1": 0.8683,
+      "aspect_micro_f1": 0.8911,
+      "aspect_macro_f1": 0.8197,
+      "per_sentiment": {
+        "Positive": {
+          "precision": 0.8862,
+          "recall": 0.9136,
+          "f1": 0.8997,
+          "support": 162
+        },
+        "Neutral": {
+          "precision": 0.766,
+          "recall": 0.8182,
+          "f1": 0.7912,
+          "support": 44
+        },
+        "Negative": {
+          "precision": 0.8889,
+          "recall": 0.8163,
+          "f1": 0.8511,
+          "support": 98
+        }
+      },
+      "per_aspect": {
+        "Product_Quality": {
+          "aspect_support": 152,
+          "aspect_precision": 0.9184,
+          "aspect_recall": 0.8882,
+          "aspect_f1": 0.903,
+          "sentiment_macro_f1": 0.8062
+        },
+        "Delivery_Shipping": {
+          "aspect_support": 51,
+          "aspect_precision": 0.8679,
+          "aspect_recall": 0.902,
+          "aspect_f1": 0.8846,
+          "sentiment_macro_f1": 0.6094
+        },
+        "Packaging": {
+          "aspect_support": 25,
+          "aspect_precision": 0.8929,
+          "aspect_recall": 1.0,
+          "aspect_f1": 0.9434,
+          "sentiment_macro_f1": 0.6005
+        },
+        "Price_Value": {
+          "aspect_support": 39,
+          "aspect_precision": 0.8837,
+          "aspect_recall": 0.9744,
+          "aspect_f1": 0.9268,
+          "sentiment_macro_f1": 0.6878
+        },
+        "Customer_Service": {
+          "aspect_support": 29,
+          "aspect_precision": 0.8438,
+          "aspect_recall": 0.931,
+          "aspect_f1": 0.8852,
+          "sentiment_macro_f1": 0.6491
+        },
+        "Other": {
+          "aspect_support": 8,
+          "aspect_precision": 0.375,
+          "aspect_recall": 0.375,
+          "aspect_f1": 0.375,
+          "sentiment_macro_f1": 0.4333
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Positive",
+          "Neutral",
+          "Negative"
+        ],
+        "matrix": [
+          [
+            148,
+            5,
+            9
+          ],
+          [
+            7,
+            36,
+            1
+          ],
+          [
+            12,
+            6,
+            80
+          ]
+        ]
+      }
+    }
+  }
+}

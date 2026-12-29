@@ -1,0 +1,305 @@
+review_id,product_id,rating,content_clean,aspect_key,sentiment_label
+9325038,6403893,1,"tôi cần dây cat6 vì tốc độ truyền tải là 500mb/s, nhưng khi tôi nhận được tốc độ toàn 100mb không khác gi dây cat5, tiki xem lý do là gì",Product_Quality,Negative
+12950625,416978,1,"đang cần dùng gấp, đặt tiki now. tới giờ lên kiểm tra báo đã nhận hàng. mà hàng thì không thấy đâu. liên hệ thì bảo chờ 4-8 tiếng. xin thông tin người giao thì tiki không cho.",Delivery_Shipping,Negative
+12950625,416978,1,"đang cần dùng gấp, đặt tiki now. tới giờ lên kiểm tra báo đã nhận hàng. mà hàng thì không thấy đâu. liên hệ thì bảo chờ 4-8 tiếng. xin thông tin người giao thì tiki không cho.",Customer_Service,Negative
+17682503,126697,1,"tai nghe kém chất lượng, dây dễ đứt",Product_Quality,Negative
+11264711,416978,2,"đọc review thấy đánh giá rất tốt nên order. máy mình dùng win 10, cắm vào tự nhận và bắt wifi. tuy nhiên bắt sóng yếu, đọc báo cũng không load được nên khá thất vọng, hiện wifi mình vẫn dùng cho điện thoại và laptop bình thường.",Product_Quality,Negative
+4805179,515550,1,cửa hàng quên gửi usb bluetooth cho mình. mình đã kiểm tra trong hộp và trong chuột vẫn không thấy usb bluetooth.,Packaging,Negative
+8230583,8378816,1,1 bền loa về không chạy chán quâ,Product_Quality,Negative
+19671458,556556,1,"loa giảm, chất lượng không tốt, về mới phát hiện bị lỗi nguồn, chập chờn không nghe được....",Product_Quality,Negative
+16761690,556556,2,loa lỗi không nghe lúc to lúc nhỏ. làm cách nào đổi lại vậy tiki,Product_Quality,Negative
+16761690,556556,2,loa lỗi không nghe lúc to lúc nhỏ. làm cách nào đổi lại vậy tiki,Customer_Service,Neutral
+17219067,556556,2,"loa nghe khá rè, trải nghiệm không tốt, không biết đây là lỗi có thể bảo hành không?",Product_Quality,Negative
+17219067,556556,2,"loa nghe khá rè, trải nghiệm không tốt, không biết đây là lỗi có thể bảo hành không?",Customer_Service,Neutral
+8723372,416613,1,cài đi cài lại mà vẫn chỉ báo có mạng mà không sử dụng được. đề nghị được đổi trả,Product_Quality,Negative
+8723372,416613,1,cài đi cài lại mà vẫn chỉ báo có mạng mà không sử dụng được. đề nghị được đổi trả,Customer_Service,Neutral
+16677729,556556,1,loa rè không nghe được. muốn được bảo hành,Product_Quality,Negative
+16677729,556556,1,loa rè không nghe được. muốn được bảo hành,Customer_Service,Neutral
+12780144,416990,1,"giao hàng trễ quá trễ, chậm hơn gần 10 ngày so với dự kiến",Delivery_Shipping,Negative
+18372935,359484,1,"cửa hàng lớn mà làm ăn kì quá, đơn hàng cả triệu mà đóng gói kinh khủng",Packaging,Negative
+3426766,416613,2,sao lại bảo hành 2 năm nhưng lại đánh dấu từ năm tháng 10/2019 vậy :))) mình vừa đặt mua vào tháng 4/2020 mà,Customer_Service,Negative
+11627224,416625,2,vừa dùng 2 tháng đã hỏng cần được tư vấn bảo hành,Product_Quality,Negative
+11627224,416625,2,vừa dùng 2 tháng đã hỏng cần được tư vấn bảo hành,Customer_Service,Neutral
+7330572,8378816,1,e không sử dụng được remote 1 loa,Product_Quality,Negative
+19991609,142439870,1,đơn dây 2m nhưng cửa hàng gửi dây 1m,Delivery_Shipping,Negative
+12882080,515550,1,sản phẩm lỗi !!!! quá thất vọng,Product_Quality,Negative
+10614642,126697,2,"tai nghe nhét tai sony mdr-ex15ap (hồng) - hàng chính hãng cũng cấp bởi happystores , moi mua nghe tam on , hoi nho . dùng hơn 1 tháng còn nghe được 1 tai , hỏi cửa hàng bảo hành sao đây",Product_Quality,Negative
+10614642,126697,2,"tai nghe nhét tai sony mdr-ex15ap (hồng) - hàng chính hãng cũng cấp bởi happystores , moi mua nghe tam on , hoi nho . dùng hơn 1 tháng còn nghe được 1 tai , hỏi cửa hàng bảo hành sao đây",Customer_Service,Neutral
+20202026,176899932,2,"sản phẩm bị lỗi không nhận tín hiều bằng đầu usb .đổi trả 2 lần, lần này là lần thứ 3. nếu sản phẩm bị lỗi nữa xin không bao giờ mua hàng này nữa.",Product_Quality,Negative
+20202026,176899932,2,"sản phẩm bị lỗi không nhận tín hiều bằng đầu usb .đổi trả 2 lần, lần này là lần thứ 3. nếu sản phẩm bị lỗi nữa xin không bao giờ mua hàng này nữa.",Customer_Service,Negative
+2083933,416613,1,tôi mua hàng của tiki đặt hàng mới nay mới bóc ra kiểm tra giao hàng 07/3 tôi không kiểm tra. bóc ra kiểm tra hàng cũ qua bảo hành giao hàng quên không vứt giấy bảo hành đi. thiết bị mờ mã vạch rách tem. thật sự quá tệ,Product_Quality,Negative
+2083933,416613,1,tôi mua hàng của tiki đặt hàng mới nay mới bóc ra kiểm tra giao hàng 07/3 tôi không kiểm tra. bóc ra kiểm tra hàng cũ qua bảo hành giao hàng quên không vứt giấy bảo hành đi. thiết bị mờ mã vạch rách tem. thật sự quá tệ,Packaging,Negative
+4731281,416990,1,"mua được 2 tuần lăn đùng ra ngất xỉu, giờ đèn không sáng nữa rồi, để gọi đổi trả",Product_Quality,Negative
+4731281,416990,1,"mua được 2 tuần lăn đùng ra ngất xỉu, giờ đèn không sáng nữa rồi, để gọi đổi trả",Customer_Service,Neutral
+3947609,416978,1,"lúc mới mua dùng khá ổn, dùng được hơn 3 tháng thì bắt đầu bắt sóng kém, chập chờn lúc được lúc mất. tôi có thể đổi trả hay bảo hành được không?",Product_Quality,Negative
+3947609,416978,1,"lúc mới mua dùng khá ổn, dùng được hơn 3 tháng thì bắt đầu bắt sóng kém, chập chờn lúc được lúc mất. tôi có thể đổi trả hay bảo hành được không?",Customer_Service,Neutral
+12091188,416978,2,không hỗ trợ xuất hoá đơn sau khi mua hàng,Customer_Service,Negative
+2181736,416625,1,các thiết bị của t thừơng xuyên gặp tình trạng đã kết nối thành công dùng bình thường sau đó di chuyển ra ngoài vùng phủ sóng rồi quay lại là không kết nối lại được,Product_Quality,Negative
+18270257,135284107,2,bình thường. dùng ổn dùng được,Other,Neutral
+16490617,176899932,1,"giao hàng siêu tốc trong ngày mà tận hôm sau mới nhận được . trong khi cần gấp và đã dặn nếu hôm sau giao thì giao sớm buổi sáng . nhưng không thấy giao , tận 12h trưa mới giao . lúc đó đã ra tiệm mua cái khác rồi . tikinow chỉ giỏi thu tiền còn dịch vụ tệ",Delivery_Shipping,Negative
+16490617,176899932,1,"giao hàng siêu tốc trong ngày mà tận hôm sau mới nhận được . trong khi cần gấp và đã dặn nếu hôm sau giao thì giao sớm buổi sáng . nhưng không thấy giao , tận 12h trưa mới giao . lúc đó đã ra tiệm mua cái khác rồi . tikinow chỉ giỏi thu tiền còn dịch vụ tệ",Customer_Service,Negative
+6814107,556556,2,"loa dè, sản phẩm không chất lượng",Product_Quality,Negative
+3536878,416990,2,cường độ sóng bình thường không cải thiện. thậm chí bắt wifi báo sai pw dù chắc chắn đã copy paste chính xác.,Product_Quality,Negative
+19834818,194860764,2,"pin sử dụng chỉ được 60 phut, dùng với láptop thì còn thấp hơn",Product_Quality,Negative
+15638579,556556,1,loa rè không nghe được. cần đổi,Product_Quality,Negative
+15638579,556556,1,loa rè không nghe được. cần đổi,Customer_Service,Neutral
+7776088,515550,1,"chào bạn, mình dùng con chuột sau 2 tháng thì chuột phải không dùng được nữa, mình muốn được hỗ trợ bảo hành thì phải như thế này?",Product_Quality,Negative
+7776088,515550,1,"chào bạn, mình dùng con chuột sau 2 tháng thì chuột phải không dùng được nữa, mình muốn được hỗ trợ bảo hành thì phải như thế này?",Customer_Service,Neutral
+2387497,416613,1,"nhà mình dùng mạng viettel gói 40 mbps, hình tốc độ modem chủ là 38 mbps, trong khi hình tốc độ của cục phát wifi tp link khi được nối dây thực tế với máy chủ là 18 mbps, khiến tốc độ chậm hơn rất nhiều. thiết nghĩ tiki nên chọn hàng chất lượng hơn khi bán cho khách",Product_Quality,Negative
+13833676,359484,2,hầu hết các phím bàn phím sử dụng 1 ngón tay là nhấn được tuy còn phím backspace phải dùng 2 ngón tay hay ấn thật mạnh mới được,Product_Quality,Negative
+9627989,8378816,2,"cửa hàng hỗ trợ mình nhé, loa cắm vào cây vi tính ổn, nhưng không bắt bluetooth. cửa hàng hỗ trợ nhé",Product_Quality,Negative
+9627989,8378816,2,"cửa hàng hỗ trợ mình nhé, loa cắm vào cây vi tính ổn, nhưng không bắt bluetooth. cửa hàng hỗ trợ nhé",Customer_Service,Neutral
+13059580,54665,1,"đảo hủy đơn không có lý do, để khách khiếu nại nhiều lần vẫn không chịu giải quyết",Customer_Service,Negative
+13059580,54665,1,"đảo hủy đơn không có lý do, để khách khiếu nại nhiều lần vẫn không chịu giải quyết",Delivery_Shipping,Negative
+2266982,515550,2,"mình mua bộ này cắm usb vào máy tính, case để dưới chân còn bàn phìm và chuột trên bàn, lúc binh thường không sao, nhưng lúc chơi game thì di chuột để xoay màn hình nhanh chút toàn bị khựng hình, đơ hình. như kiểu chuột không đáp ứng được tốc độ hay sao đó. khi dùng 1 con chuột không dây khác, không dùng chung với bàn phím thì lại bình thường. nên thấy không hài lòng lắm. p/s : mình chơi world of warships",Product_Quality,Negative
+16287922,126697,1,"micro hư, yêu cầu cửa hàng xem lại chất lượng sản phẩm trc khi bán ạ",Product_Quality,Negative
+3047901,416613,2,sản phẩm mẫu mã ổn. cài đặt kết nối dùng xong 1 ngày. sang hôm sau không kết nối được. tín hiệu kết nối internet không hoạt động.... nhà cũng cấp xem và hỗ trợ giúp mình.,Product_Quality,Negative
+3047901,416613,2,sản phẩm mẫu mã ổn. cài đặt kết nối dùng xong 1 ngày. sang hôm sau không kết nối được. tín hiệu kết nối internet không hoạt động.... nhà cũng cấp xem và hỗ trợ giúp mình.,Customer_Service,Neutral
+9640025,54665,1,"sản phẩm đã bị tráo đổi hàng giả. bao bì là thật nhưng sản phẩm là giả. không có logo, đèn tín hiệu không sáng, thiết kế sản phẩm khác với sản phẩm thật.",Product_Quality,Negative
+1913951,515550,2,"mình đi tặng quà nên không biết chất lượng sản phẩm như thế nào, nhưng chất lượng chắc không đến nỗi tệ. nhưng thời gian giao hàng quá lâu, khác xa với dự kiến giao hàng. nếu không chắc giao được vào 1 ngày nào đó thì ít ra dự kiến giao hàng cũng chỉ xê dịch từ 2-3 ngày, đây từ ngày đặt hàng đến 7 ngày sau vẫn chỉ ở trang thái đang đóng gói. may mắn mình đặt trc chứ nếu tặng quà kiểu này chắc đến sau ngày sn của bạn mình thì họ mới nhận được. mình luôn tin tưởng sản phẩm của tiki nhưng mình đã bị trường hợp này 2 lần. nếu lần sau mình mua hàng ở tiki mình sẽ cân nhắc thật kỹ.",Delivery_Shipping,Negative
+16715580,8378816,1,"nhận được loa kích thước nhỏ hơn và nhẹ cân hơn khá nhiều so với thông tin trong mô tả sản phẩm, chất lượng âm thanh rất chán. lần nào mua hàng tiki cũng chọn tiki trading vì tin tưởng, nhưng lần này khá thất vọng. đã gửi yêu cầu đổi trả.",Product_Quality,Negative
+16715580,8378816,1,"nhận được loa kích thước nhỏ hơn và nhẹ cân hơn khá nhiều so với thông tin trong mô tả sản phẩm, chất lượng âm thanh rất chán. lần nào mua hàng tiki cũng chọn tiki trading vì tin tưởng, nhưng lần này khá thất vọng. đã gửi yêu cầu đổi trả.",Customer_Service,Neutral
+13090969,416978,1,"hàng hàng giả... driver nhận thành realtek không phải tp-link.. sóng yếu, chập chờn",Product_Quality,Negative
+12893131,515550,1,sai lầm đầu tiên của mình là không nhìn ngày hẹn trc khi thanh toán hẹn tới nửa tháng sai lầm thứ 2 đặt đặt tại tiki tin tưởng nên thanh toán trược hẹn 15 ngày rồi nhưng tới 19 ngày mới nhận được quá tệ chậm tới 4 ngày mình đặt các sàn khác kể cả từ tp hcm ra cũng chỉ 4 ngày,Delivery_Shipping,Negative
+11311674,556556,1,"không oki. cảm thấy không oki,ll",Other,Negative
+15044496,416613,1,"treo đầu dê, bán thịt",Product_Quality,Negative
+3432643,416978,2,"sản phẩm mới đẹp, đóng gói cẩn thận, nhưng cài đặt được 90% thì dừng không chạy nữa, cài đi cài lại 3 lần vẫn vậy. có tín hiệu mạng nhưng không vào được.",Product_Quality,Negative
+3432643,416978,2,"sản phẩm mới đẹp, đóng gói cẩn thận, nhưng cài đặt được 90% thì dừng không chạy nữa, cài đi cài lại 3 lần vẫn vậy. có tín hiệu mạng nhưng không vào được.",Packaging,Positive
+13037753,556556,1,chất lượng sản phẩm không có vấn đề nhưng tiki nên kiểm soát khâu giao hàng vì đơn vị giao hàng của tiki chứ không phải bên ngoài mà lấy hàng về kho nhưng không đem giao mà để trễ gần 1 tuần. nhắn cho tiki thì xin lỗi rồi kêu chờ thêm 7 đến 10 ngày. đã trễ 1 tuần chưa đủ lâu hay sao mà kêu chờ thêm 1 tuần nữa. kêu hủy đơn ngày mai giao luôn. ông giao hàng kêu thấy gói hàng trong kho lâu lắm rồi. quá bực bội cho lần mua này. mua mà phải chờ đợi rồi nhắn hỏi tùm lum,Product_Quality,Positive
+13037753,556556,1,chất lượng sản phẩm không có vấn đề nhưng tiki nên kiểm soát khâu giao hàng vì đơn vị giao hàng của tiki chứ không phải bên ngoài mà lấy hàng về kho nhưng không đem giao mà để trễ gần 1 tuần. nhắn cho tiki thì xin lỗi rồi kêu chờ thêm 7 đến 10 ngày. đã trễ 1 tuần chưa đủ lâu hay sao mà kêu chờ thêm 1 tuần nữa. kêu hủy đơn ngày mai giao luôn. ông giao hàng kêu thấy gói hàng trong kho lâu lắm rồi. quá bực bội cho lần mua này. mua mà phải chờ đợi rồi nhắn hỏi tùm lum,Delivery_Shipping,Negative
+13037753,556556,1,chất lượng sản phẩm không có vấn đề nhưng tiki nên kiểm soát khâu giao hàng vì đơn vị giao hàng của tiki chứ không phải bên ngoài mà lấy hàng về kho nhưng không đem giao mà để trễ gần 1 tuần. nhắn cho tiki thì xin lỗi rồi kêu chờ thêm 7 đến 10 ngày. đã trễ 1 tuần chưa đủ lâu hay sao mà kêu chờ thêm 1 tuần nữa. kêu hủy đơn ngày mai giao luôn. ông giao hàng kêu thấy gói hàng trong kho lâu lắm rồi. quá bực bội cho lần mua này. mua mà phải chờ đợi rồi nhắn hỏi tùm lum,Customer_Service,Negative
+19534414,416625,1,rao bán 840 gửi hàng 820. làm ăn bố,Delivery_Shipping,Negative
+5831901,416990,1,"sản phẩm kém, chỉ dùng tốt trong vài hôm đầu. càng dùng tốc độ càng chậm, sau 1 tuần so speed với điện thoại chỉ còn 1/10 cùng wifi",Product_Quality,Negative
+10778346,8378816,1,loa cắm rắc không kết nối được với laptop và điện thoại nút tăng nhỏ âm lượng vặn chạy vòng tròn không có điểm dừng,Product_Quality,Negative
+19370821,176899932,1,chuột trái kích không được. đề nghị đổi trả,Product_Quality,Negative
+19370821,176899932,1,chuột trái kích không được. đề nghị đổi trả,Customer_Service,Neutral
+3601799,359484,2,hàng đẹp dùng tốt cho 2 sao do nhân viên giao hàng đã đưa thừa hàng cho mình đã gửi lại đàng hoàng vậy mà còn khó chịu trách mình như kiểu mình lắm mất thời gian vậy. mà giao đúng lúc đi học nữa tối về mới thấy chứ thấy ngay mình đã trả luôn,Product_Quality,Positive
+3601799,359484,2,hàng đẹp dùng tốt cho 2 sao do nhân viên giao hàng đã đưa thừa hàng cho mình đã gửi lại đàng hoàng vậy mà còn khó chịu trách mình như kiểu mình lắm mất thời gian vậy. mà giao đúng lúc đi học nữa tối về mới thấy chứ thấy ngay mình đã trả luôn,Delivery_Shipping,Negative
+10129115,515550,1,cho mình hỏi là đầu usb cấm vào máy tính để ở đâu trong chuột hay bàn phím mà mình tìm không thấy ah? mình vừa nhận hàng xong,Packaging,Negative
+10893846,556556,1,tôi muốn đổi sản phẩm bị lỗi một cổng ra của loa nhỏ,Product_Quality,Negative
+10893846,556556,1,tôi muốn đổi sản phẩm bị lỗi một cổng ra của loa nhỏ,Customer_Service,Neutral
+20094601,194860764,1,gửi tin nhắn mà cửa hàng coi thường không trả lời. dùng thì nghe nhỏ lắm. nói chung không nên mua.,Customer_Service,Negative
+20094601,194860764,1,gửi tin nhắn mà cửa hàng coi thường không trả lời. dùng thì nghe nhỏ lắm. nói chung không nên mua.,Product_Quality,Negative
+20258107,54665,1,chưa nhận được hàng. xin kiểm tra lại dùm,Delivery_Shipping,Negative
+12109003,126697,2,dùng được hơn 1 tháng thì bị tiếng bên to bên nhỏ dù không để xoắn dây hay va chạm mạnh gì.,Product_Quality,Negative
+17566176,416613,1,"wifi giật, đang dùng tự nhiên văng ra, có khi không vào được",Product_Quality,Negative
+13316600,416613,2,sóng không mạnh lắm sóng không được mạnh lắm,Product_Quality,Negative
+11134787,54665,3,mình quên không để ý là chuột này cần thêm tấm lót chuột thì sẽ nhạy hơn trên bề mặt bàn bình thường ak.,Product_Quality,Neutral
+7135759,515550,3,"bàn phím hơi ộp ẹp, chuột thì ổn. đôi lúc bàn phím chập chờn và giật",Product_Quality,Negative
+15894488,556556,3,loa nghe được nhưg tiếng hơi bé,Product_Quality,Neutral
+5954777,8378816,3,"chất lượng âm thanh tốt trong tầm giá, điều khiển dùng bình thường nhưng chỉnh âm lượng thông laptop không được, chỉ chỉnh được trên điện thoại.",Product_Quality,Neutral
+5954777,8378816,3,"chất lượng âm thanh tốt trong tầm giá, điều khiển dùng bình thường nhưng chỉnh âm lượng thông laptop không được, chỉ chỉnh được trên điện thoại.",Price_Value,Positive
+19609348,176899932,3,"giao hàng chậm quá, không đúng hẹn",Delivery_Shipping,Negative
+19352755,142439870,3,"dùng được mấy hôm thì hỏng, sạc không vào diện",Product_Quality,Negative
+11832823,126697,3,"nghe bình thường, đúng tầm giá",Product_Quality,Neutral
+11832823,126697,3,"nghe bình thường, đúng tầm giá",Price_Value,Neutral
+17337120,359484,3,mình muốn chọn một sản phẩm bàn phím nhỏ gọn để tiện bỏ vào balo đi du lịch nhưng nhưng thông tin về kích thước của sản phẩm không đúng như mô tả. kích thước theo mô tả sản phẩm là: xấp xỉ 34.31 x 15.57 cm kích thước sản phẩm thực tế: 45 x 155 cm,Product_Quality,Negative
+16382303,515550,3,"bàn phím và cục thu cách 3m ở giữa là cái lan can , gõ gãy tay không lên chữ :(",Product_Quality,Negative
+2388276,515550,3,"sản phẩm đẹp, vừa tay, dễ sử dụng, đóng gói kĩ. bàn phím mềm dễ gõ, tuy nhiên khi đặt chuột khoảng cách xa ti vi khoảng 5m thì chuột không nhạy nữa, dù thông tin sản phẩm là cách xa 10m",Product_Quality,Neutral
+2388276,515550,3,"sản phẩm đẹp, vừa tay, dễ sử dụng, đóng gói kĩ. bàn phím mềm dễ gõ, tuy nhiên khi đặt chuột khoảng cách xa ti vi khoảng 5m thì chuột không nhạy nữa, dù thông tin sản phẩm là cách xa 10m",Packaging,Positive
+4558068,855600,3,"đây không phải mình đánh giá về chất lượng sản phẩm , sản phẩm nghe rất tốt , nhưng thời gian giao hàng của tiki quá lâu , cảm thấy rất chán phong cách giao hàng rất nghiệp dư",Product_Quality,Positive
+4558068,855600,3,"đây không phải mình đánh giá về chất lượng sản phẩm , sản phẩm nghe rất tốt , nhưng thời gian giao hàng của tiki quá lâu , cảm thấy rất chán phong cách giao hàng rất nghiệp dư",Delivery_Shipping,Negative
+3647142,8378816,3,"chất lượng âm thanh khá,tạm được",Product_Quality,Neutral
+2342769,515550,3,"sản phẩm đang dùng chưa thấy vấn đề gì, mỗi tội mình nhận hàng đổi trả của người khác, còn nguyên hóa đơn cũ ở sản phẩm",Product_Quality,Neutral
+2342769,515550,3,"sản phẩm đang dùng chưa thấy vấn đề gì, mỗi tội mình nhận hàng đổi trả của người khác, còn nguyên hóa đơn cũ ở sản phẩm",Packaging,Negative
+16356308,135284107,3,"tai nghe ổn, thỉnh thoảng bị nhiễu phải tắt mở lại, có độ trễ nhỏ, còn bền thì chưa biết",Product_Quality,Neutral
+4154192,855600,3,so với mức giá thật (mua) sản phẩm chất lượng chấp nhận được. tuy nhiên tiki nên niêm yết giá chính xác. giá trang web của hãng sản phẩm chỉ là 390 không chứ không phải 690 không (tăng 300 không). lưu ý thêm dây hơi mảng nên dùng không cẩn thận có thể đứt gãy,Product_Quality,Neutral
+4154192,855600,3,so với mức giá thật (mua) sản phẩm chất lượng chấp nhận được. tuy nhiên tiki nên niêm yết giá chính xác. giá trang web của hãng sản phẩm chỉ là 390 không chứ không phải 690 không (tăng 300 không). lưu ý thêm dây hơi mảng nên dùng không cẩn thận có thể đứt gãy,Price_Value,Negative
+3432952,8378816,3,"nhanh va gọn, noiis chung là tốt",Delivery_Shipping,Positive
+3432952,8378816,3,"nhanh va gọn, noiis chung là tốt",Product_Quality,Positive
+5934313,855600,3,"đây là lần thứ hai mình mua sản phẩm này lần đầu thì đóng gói rất ổn, hộp đầy đủ còn lần sau này thì sơ sài quá có. điều là chất lượng sản phẩm thì ổn nên mình không đổi",Packaging,Negative
+5934313,855600,3,"đây là lần thứ hai mình mua sản phẩm này lần đầu thì đóng gói rất ổn, hộp đầy đủ còn lần sau này thì sơ sài quá có. điều là chất lượng sản phẩm thì ổn nên mình không đổi",Product_Quality,Positive
+12035524,416625,3,chưa sử dụng nên không có đánh giá,Other,Neutral
+13315042,126697,3,tôi hài nong voi sản phẩm,Product_Quality,Positive
+4760475,515550,3,bàn phím hơi nhẹ và kít quá đánh nhanh bị dính phím và chữ. nếu có điều kiện mua phím cơ có lẽ sẽ tốt hơn,Product_Quality,Negative
+18310174,416978,3,tốc độ đường truyền quá chạm,Product_Quality,Negative
+9587696,416990,3,"giao hàng đúng thời hạn, đóng gói kỹ",Delivery_Shipping,Positive
+9587696,416990,3,"giao hàng đúng thời hạn, đóng gói kỹ",Packaging,Positive
+9797844,126697,3,"nghe bình thường, so với loại khác cùng giá tiền thì thua xa",Product_Quality,Neutral
+9797844,126697,3,"nghe bình thường, so với loại khác cùng giá tiền thì thua xa",Price_Value,Negative
+6605974,515550,3,"rất thích bộ này tuy nhiên mới mua hồi tháng 5 mà giờ chuột có vấn đề rồi, con lăn không nhạy, lăn lên xuống bị giựt giựt, bàn phím đôi khi không ăn, phải tắt đi tháo giắc cắm ra rồi cắm lại mới dùng tiếp được, bảo hành như thế nào tiki ơi",Product_Quality,Negative
+6605974,515550,3,"rất thích bộ này tuy nhiên mới mua hồi tháng 5 mà giờ chuột có vấn đề rồi, con lăn không nhạy, lăn lên xuống bị giựt giựt, bàn phím đôi khi không ăn, phải tắt đi tháo giắc cắm ra rồi cắm lại mới dùng tiếp được, bảo hành như thế nào tiki ơi",Customer_Service,Neutral
+2495132,416625,3,"sản phẩm mình mua được đóng gói chắc chắn, đẹp nhưng không biết có phải sản phẩm bị lỗi không nhưng rất hay bị rớt mạng, tự nhiên không thấy wifi đâu, khoảng cách từ wifi đến vị trí sử dụng chỉ khoảng 10m, chơi game rất khó chịu, xem phim, lướt web thì chấp nhận được.",Packaging,Positive
+2495132,416625,3,"sản phẩm mình mua được đóng gói chắc chắn, đẹp nhưng không biết có phải sản phẩm bị lỗi không nhưng rất hay bị rớt mạng, tự nhiên không thấy wifi đâu, khoảng cách từ wifi đến vị trí sử dụng chỉ khoảng 10m, chơi game rất khó chịu, xem phim, lướt web thì chấp nhận được.",Product_Quality,Negative
+18908489,142439870,3,"cửa hàng bất cẩn, giao sai hàng, đặt 1m giao 2m. inbox không trả lời. come on!",Delivery_Shipping,Negative
+18908489,142439870,3,"cửa hàng bất cẩn, giao sai hàng, đặt 1m giao 2m. inbox không trả lời. come on!",Customer_Service,Negative
+12844288,416625,3,"tiki trading nhưng giao hàng quá lâu, mất đúng 6 ngày mới nhận được hàng, trong khi mua đồ bên trung quốc cũng chỉ 6 ngày là đến tay, tiki cần phải xem lại cơ cấu giao nhận hàng",Delivery_Shipping,Negative
+12514975,126697,3,dùng mới 1 tháng thì không nghe được 1 tai,Product_Quality,Negative
+3734241,855600,3,"giao hàng không đúng màu, đặt xanh dương nhưng lại giao xanh ngọc",Delivery_Shipping,Negative
+11962487,515550,3,sản phẩm tốt. nhưng giao trễ hơn dự kiến 1 tuần.,Product_Quality,Positive
+11962487,515550,3,sản phẩm tốt. nhưng giao trễ hơn dự kiến 1 tuần.,Delivery_Shipping,Negative
+14195254,416613,3,"hàng dùng tạm được. tuy nhiên, thỉnh thoảng bị mất kết nối phải cắm lại jack cắm",Product_Quality,Neutral
+2168582,126697,3,lần đầu tiên hơi thất vọng với tiki một xíu vì gửi sản phẩm không giống trong hình mình search trên google cũng không thấy mẫu sony ex15ap nào có thiết kế dây như này,Product_Quality,Negative
+3050132,556556,3,sản phẩm này đúng như ma tổ. rất là ủng hộ cửa hàng.,Product_Quality,Positive
+17888537,142439870,3,"đóng gói cẩn thận, giao hàng khá nhanh. nhưng chân sạc lỏng lẻo.",Packaging,Positive
+17888537,142439870,3,"đóng gói cẩn thận, giao hàng khá nhanh. nhưng chân sạc lỏng lẻo.",Delivery_Shipping,Positive
+17888537,142439870,3,"đóng gói cẩn thận, giao hàng khá nhanh. nhưng chân sạc lỏng lẻo.",Product_Quality,Negative
+16039688,556556,3,binh thườngndjduidbdhejee,Other,Neutral
+8452531,416990,3,không hỗ trợ kali linux version mới,Product_Quality,Negative
+3647389,416978,3,"tự tìm luôn không cần cài driver win 10 , nhỏ gọn tốt bắt sóng cũng không xa lắm , nói chung tiền nào của nấy , dùng wpa 172 của tp link ổn hơn .",Product_Quality,Positive
+3647389,416978,3,"tự tìm luôn không cần cài driver win 10 , nhỏ gọn tốt bắt sóng cũng không xa lắm , nói chung tiền nào của nấy , dùng wpa 172 của tp link ổn hơn .",Price_Value,Neutral
+2909546,8378816,3,tạm được .sản phẩm không tốt lắm được kiểm tra hàng là 1 cách tốt tôi thích như vậy để kiểm tra trc dễ đổi trả và nhận hay không cũng dễ hơn,Product_Quality,Negative
+2909546,8378816,3,tạm được .sản phẩm không tốt lắm được kiểm tra hàng là 1 cách tốt tôi thích như vậy để kiểm tra trc dễ đổi trả và nhận hay không cũng dễ hơn,Customer_Service,Positive
+1819350,515550,3,"không ngờ tiki bần dữ vậy. muốn giảm chi phí không kèm pin cũng được đây đưa cục pin dỏm. làm mất công nguyên buổi chiều hỳ hục update cài drivers các kiểu tưởng win 10 mới update không sài được. buồn buồn thay pin xịn vô nhận cái một. gây rắc rối cho khách hàng quá. còn phím chuột thì sài cơ bản ổn, mình mua cho ba mình dùng. thương hiệu logitech thì mình cũng dùng nhiều trong thời gian dài.",Packaging,Negative
+1819350,515550,3,"không ngờ tiki bần dữ vậy. muốn giảm chi phí không kèm pin cũng được đây đưa cục pin dỏm. làm mất công nguyên buổi chiều hỳ hục update cài drivers các kiểu tưởng win 10 mới update không sài được. buồn buồn thay pin xịn vô nhận cái một. gây rắc rối cho khách hàng quá. còn phím chuột thì sài cơ bản ổn, mình mua cho ba mình dùng. thương hiệu logitech thì mình cũng dùng nhiều trong thời gian dài.",Product_Quality,Positive
+17141893,515550,3,"đóng gói tốt, kèm theo pin, chất lượng vật liệu ổn nhưng chạy không ổn định lắm, cách máy tính có hơn 1m thôi mà thỉnh thoảng bị giật giật! đang tiếp tục theo dõi",Packaging,Positive
+17141893,515550,3,"đóng gói tốt, kèm theo pin, chất lượng vật liệu ổn nhưng chạy không ổn định lắm, cách máy tính có hơn 1m thôi mà thỉnh thoảng bị giật giật! đang tiếp tục theo dõi",Product_Quality,Neutral
+19969553,1935009,5,"uầy, tai nghe chính hãng đỉnh thực sự , trước toàn mua mấy cái tai chưa tới 200 nghe không hay lại còn hay hỏng , khuyến khích nên mua nhé mọi người. 5 sao cho tiki không có nhưng :",Product_Quality,Positive
+16508541,135284107,5,phù hợp giá tiền nếu ai muốn nghe nhạc hay thì đây không phải sự lựa chọn tốt,Price_Value,Positive
+16508541,135284107,5,phù hợp giá tiền nếu ai muốn nghe nhạc hay thì đây không phải sự lựa chọn tốt,Product_Quality,Negative
+17581732,123836523,5,"sản phẩm chính hãng dùng tốt, sạc pin nhanh. còn độ bền thì chờ thời gian mới biết được.",Product_Quality,Positive
+4512367,855600,5,tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời tuyệt vời,Other,Positive
+12709527,126697,5,đối với mình chỉ thỉnh thoảng nghe nhạc chủ yếu gọi điện thì tai nghe này quá ổn. tuy nhiên nút trên dây chỉ dùng để mở tắt chứ không điều chỉnh âm lượng được. có đính kèm miếng lót nhựa để thay thế,Product_Quality,Positive
+14246699,8378816,5,với tầm giá này nghe rất ổn bass ấm. nhạc khỏe. sản phẩm đáng mua với giá như thế,Price_Value,Positive
+14246699,8378816,5,với tầm giá này nghe rất ổn bass ấm. nhạc khỏe. sản phẩm đáng mua với giá như thế,Product_Quality,Positive
+17569424,194860764,5,"giao hàng nhanh, hàng chuẩn, nghe chất âm tốt, kết nối ổn định",Delivery_Shipping,Positive
+17569424,194860764,5,"giao hàng nhanh, hàng chuẩn, nghe chất âm tốt, kết nối ổn định",Product_Quality,Positive
+15909882,135284107,5,"pin tốt và nghe tốt, rất ổn trong tầm giá",Product_Quality,Positive
+15909882,135284107,5,"pin tốt và nghe tốt, rất ổn trong tầm giá",Price_Value,Positive
+8570514,359484,5,"chất lượng tốt, bàn phím đem lại trải nghiệm gõ ổn, thiết kế như bao bàn phím thường khác, nói chung với giá tiền v là ổn rồi",Product_Quality,Positive
+8570514,359484,5,"chất lượng tốt, bàn phím đem lại trải nghiệm gõ ổn, thiết kế như bao bàn phím thường khác, nói chung với giá tiền v là ổn rồi",Price_Value,Positive
+11065021,54665,5,hơi nhỏ xíu không biết bền không. tạm thời cho 5 sao ?,Product_Quality,Neutral
+16700637,416625,4,hàng tốt nhưng kết nối mạng hơi yếu,Product_Quality,Neutral
+19502801,142439870,5,"dây cáp chắc, đầu cắm chắc chắn, vững",Product_Quality,Positive
+19945720,123836523,5,tiki giao nhanh thần tốc. chất lượng sản phẩm xịn xò. mua được giá tốt. cám ơn tiki nhiều lắm!!!!,Delivery_Shipping,Positive
+19945720,123836523,5,tiki giao nhanh thần tốc. chất lượng sản phẩm xịn xò. mua được giá tốt. cám ơn tiki nhiều lắm!!!!,Product_Quality,Positive
+19945720,123836523,5,tiki giao nhanh thần tốc. chất lượng sản phẩm xịn xò. mua được giá tốt. cám ơn tiki nhiều lắm!!!!,Price_Value,Positive
+3232851,556556,5,giao hàng rất nhanh. mẫu mã đẹp. giá cả vừa túi tiền. chất lượng phải qua sử dụng mới có thể đưa ra kết luận,Delivery_Shipping,Positive
+3232851,556556,5,giao hàng rất nhanh. mẫu mã đẹp. giá cả vừa túi tiền. chất lượng phải qua sử dụng mới có thể đưa ra kết luận,Product_Quality,Positive
+3232851,556556,5,giao hàng rất nhanh. mẫu mã đẹp. giá cả vừa túi tiền. chất lượng phải qua sử dụng mới có thể đưa ra kết luận,Price_Value,Positive
+2371582,416613,4,"sản phẩm mình mua sau 1 thời gian sử dụng bị hiện tượng như hình, đèn giữa nhấp nháy đỏ nhưng wifi phát ra không có kết nối internet. mình cắm trực tiếp dây mạng vào laptop thì có mạng. sản phẩm của mình vẫn còn bảo hành mong tiki hỗ trợ giúp mình.",Product_Quality,Negative
+2371582,416613,4,"sản phẩm mình mua sau 1 thời gian sử dụng bị hiện tượng như hình, đèn giữa nhấp nháy đỏ nhưng wifi phát ra không có kết nối internet. mình cắm trực tiếp dây mạng vào laptop thì có mạng. sản phẩm của mình vẫn còn bảo hành mong tiki hỗ trợ giúp mình.",Customer_Service,Neutral
+11818347,356188,5,"lúc nào cũng thích sản phẩm nếu máy tinh không di chuyển nhiều, hàng logitech thì tin dùng nhiêu năm nay rồi",Product_Quality,Positive
+2928212,556556,5,mình đặt hàng với nhà cũng cấp là tiki trading. giá còn 438.000đ. dự kiến giao là hôm nay nhưng sáng hôm qua đã nhận được hàng. mới dùng thử nhưng thấy âm thanh cũng khá ổn. bluetooth thì phải rút dây 3.5mm ra thì mới kết nối được. hơi phiền chút nhưng cũng không sao. với giá tiền như này thì mình thấy sản phẩm là tốt.,Delivery_Shipping,Positive
+2928212,556556,5,mình đặt hàng với nhà cũng cấp là tiki trading. giá còn 438.000đ. dự kiến giao là hôm nay nhưng sáng hôm qua đã nhận được hàng. mới dùng thử nhưng thấy âm thanh cũng khá ổn. bluetooth thì phải rút dây 3.5mm ra thì mới kết nối được. hơi phiền chút nhưng cũng không sao. với giá tiền như này thì mình thấy sản phẩm là tốt.,Product_Quality,Positive
+2928212,556556,5,mình đặt hàng với nhà cũng cấp là tiki trading. giá còn 438.000đ. dự kiến giao là hôm nay nhưng sáng hôm qua đã nhận được hàng. mới dùng thử nhưng thấy âm thanh cũng khá ổn. bluetooth thì phải rút dây 3.5mm ra thì mới kết nối được. hơi phiền chút nhưng cũng không sao. với giá tiền như này thì mình thấy sản phẩm là tốt.,Price_Value,Positive
+19156495,142439870,5,"ngoại hình bắt mắt, nhìn như hàng chính hãng, chất lượng chưa dùng nên không rõ, giao hàng đúng hẹn.",Product_Quality,Positive
+19156495,142439870,5,"ngoại hình bắt mắt, nhìn như hàng chính hãng, chất lượng chưa dùng nên không rõ, giao hàng đúng hẹn.",Delivery_Shipping,Positive
+19169055,126697,5,"giao sớm, đúng hàng, đúng màu, chất lượng ổn. nghe bass nhẹ, không ồ, âm khá hay. đeo rất gọn, không cấn, không đau, có 3 kích thước tip để thay",Delivery_Shipping,Positive
+19169055,126697,5,"giao sớm, đúng hàng, đúng màu, chất lượng ổn. nghe bass nhẹ, không ồ, âm khá hay. đeo rất gọn, không cấn, không đau, có 3 kích thước tip để thay",Product_Quality,Positive
+19939848,1935009,5,"hàng chính hãng, nguyên tem nguyên seal. dùng iphone thì nên dùng dây phone chính hãng, mua mấy cái hàng giả gần 200k nhưng chất lượng rất tệ. khuyến cáo dùng hàng real, mắc hơn chút nhưng tiền nào của nấy.",Product_Quality,Positive
+19939848,1935009,5,"hàng chính hãng, nguyên tem nguyên seal. dùng iphone thì nên dùng dây phone chính hãng, mua mấy cái hàng giả gần 200k nhưng chất lượng rất tệ. khuyến cáo dùng hàng real, mắc hơn chút nhưng tiền nào của nấy.",Packaging,Positive
+13959930,416978,5,"sản phẩm tốt, chính hãng , rất tiện lợi !",Product_Quality,Positive
+12673692,855600,5,"mình mua tai nghe màu bạc trông rất ổn lần đầu mua tai đút nên cảm giác nghe cũng hơi lạ âm thanh nghe ổn rõ ràng, mỗi tội dây tai nghe hơi mỏng manh với hơi rối có thêm nhiều mút tai để thay thế cảm thấy hài lòng trong tầm tiền",Product_Quality,Positive
+12673692,855600,5,"mình mua tai nghe màu bạc trông rất ổn lần đầu mua tai đút nên cảm giác nghe cũng hơi lạ âm thanh nghe ổn rõ ràng, mỗi tội dây tai nghe hơi mỏng manh với hơi rối có thêm nhiều mút tai để thay thế cảm thấy hài lòng trong tầm tiền",Price_Value,Positive
+17734723,416978,5,"hàng tốt, giá ổn, mua cho bx dùng quá ổn",Product_Quality,Positive
+17734723,416978,5,"hàng tốt, giá ổn, mua cho bx dùng quá ổn",Price_Value,Positive
+16574257,126697,5,sản phẩm như hình. tốt trong tầm giá. tiki đóng gói rất đẹp và chắc chắn. giao hành nhanh.,Product_Quality,Positive
+16574257,126697,5,sản phẩm như hình. tốt trong tầm giá. tiki đóng gói rất đẹp và chắc chắn. giao hành nhanh.,Price_Value,Positive
+16574257,126697,5,sản phẩm như hình. tốt trong tầm giá. tiki đóng gói rất đẹp và chắc chắn. giao hành nhanh.,Packaging,Positive
+16574257,126697,5,sản phẩm như hình. tốt trong tầm giá. tiki đóng gói rất đẹp và chắc chắn. giao hành nhanh.,Delivery_Shipping,Positive
+4037656,416625,5,hàng chính hãng. sản xuất năm 2008. dùng ổn trong tầm giá,Product_Quality,Positive
+4037656,416625,5,hàng chính hãng. sản xuất năm 2008. dùng ổn trong tầm giá,Price_Value,Positive
+20207220,1935009,5,"âm thanh tốt, hàng chính hãng nên nghe không phải rút ra cắm lại như hàng mấy chục nghìn",Product_Quality,Positive
+19470994,176899932,5,sản phẩm dùng mượt. màu dễ thương. không có tiếng nhấp chuột. rất ổn,Product_Quality,Positive
+3186440,356188,5,rất ổn với giá như này. di chuột khá nhậy. mong là dùng được lâu không bị hỏng,Product_Quality,Positive
+3186440,356188,5,rất ổn với giá như này. di chuột khá nhậy. mong là dùng được lâu không bị hỏng,Price_Value,Positive
+2983463,91191259,4,tiki now giao nhanh. dây xịn quá dài tận 3m phải quấn dây cho đỡ vướng víu,Delivery_Shipping,Positive
+2983463,91191259,4,tiki now giao nhanh. dây xịn quá dài tận 3m phải quấn dây cho đỡ vướng víu,Product_Quality,Positive
+19535442,1935009,4,"âm thanh tốt, mang lâu không bị đau tai đóng gói dây bị gập",Product_Quality,Positive
+19535442,1935009,4,"âm thanh tốt, mang lâu không bị đau tai đóng gói dây bị gập",Packaging,Negative
+19424379,123836523,5,"sạc pin nhanh, thiết kế nhỏ gọn. tiki đóng gói cẩn thận và chắc chắn, giao hàng nhanh chóng",Product_Quality,Positive
+19424379,123836523,5,"sạc pin nhanh, thiết kế nhỏ gọn. tiki đóng gói cẩn thận và chắc chắn, giao hàng nhanh chóng",Packaging,Positive
+19424379,123836523,5,"sạc pin nhanh, thiết kế nhỏ gọn. tiki đóng gói cẩn thận và chắc chắn, giao hàng nhanh chóng",Delivery_Shipping,Positive
+10511401,8378816,5,"hàng giao nhanh, ngoại quan ổn, âm thanh nghe được so với giá tiền. đang trải nghiệm...",Delivery_Shipping,Positive
+10511401,8378816,5,"hàng giao nhanh, ngoại quan ổn, âm thanh nghe được so với giá tiền. đang trải nghiệm...",Product_Quality,Positive
+10511401,8378816,5,"hàng giao nhanh, ngoại quan ổn, âm thanh nghe được so với giá tiền. đang trải nghiệm...",Price_Value,Positive
+3715973,359484,5,"mình dùng chống cháy 3 tháng rồi mà phím vẫn cứ như mới, hành trình phím ngắn dễ dùng để gõ văn bản. ngược lại không hợp với chơi game lắm, nhấn mạnh phím space riết rồi thì nó cũng bị bệnh cố hữu: chênh, lỏng lẻo. tầm giá này thì con này quá ổn, không đòi hỏi gì hơn, đang tích tiền mua cosair k70 low profile đổi vị :)",Product_Quality,Positive
+3715973,359484,5,"mình dùng chống cháy 3 tháng rồi mà phím vẫn cứ như mới, hành trình phím ngắn dễ dùng để gõ văn bản. ngược lại không hợp với chơi game lắm, nhấn mạnh phím space riết rồi thì nó cũng bị bệnh cố hữu: chênh, lỏng lẻo. tầm giá này thì con này quá ổn, không đòi hỏi gì hơn, đang tích tiền mua cosair k70 low profile đổi vị :)",Price_Value,Positive
+19151095,176899932,5,sẽ quay lại đánh giá sau khi sử dụng,Other,Neutral
+18666864,194860764,5,"giao hàng nhanh , sản phẩm ổn nên mua nha mọi người",Delivery_Shipping,Positive
+18666864,194860764,5,"giao hàng nhanh , sản phẩm ổn nên mua nha mọi người",Product_Quality,Positive
+20265331,176899932,5,mua đồ điện tử thì cứ lên tiki đặt cho an tâm,Other,Positive
+13298066,54665,5,tiki giao hàng nhanh sản phẩm đúng với mô tả.,Delivery_Shipping,Positive
+13298066,54665,5,tiki giao hàng nhanh sản phẩm đúng với mô tả.,Product_Quality,Positive
+6883324,556556,5,"sản phẩm khá đẹp, âm thanh nghe khá ổn, kết nối được với điên thoại bằng bluetooth nên rất tiện.chỉ tiếc là âm trầm hơi yếu nếu ấm và mạnh hơn một tí là tuyệt vời trong tâm giá.",Product_Quality,Positive
+6883324,556556,5,"sản phẩm khá đẹp, âm thanh nghe khá ổn, kết nối được với điên thoại bằng bluetooth nên rất tiện.chỉ tiếc là âm trầm hơi yếu nếu ấm và mạnh hơn một tí là tuyệt vời trong tâm giá.",Price_Value,Positive
+14238881,416978,5,"cắm vào máy, đánh pass rùi dùng tui thích đơn giản như vầy",Product_Quality,Positive
+18045518,194860764,5,"cảm ứng khá nhạy, giá tốt. rất ưng ý luôn",Product_Quality,Positive
+18045518,194860764,5,"cảm ứng khá nhạy, giá tốt. rất ưng ý luôn",Price_Value,Positive
+17984122,1935009,5,"tai nghe tốt, không nên tiếc tiền mua loại rẻ hơn",Product_Quality,Positive
+17984122,1935009,5,"tai nghe tốt, không nên tiếc tiền mua loại rẻ hơn",Price_Value,Positive
+3352501,855600,4,"mình nhận được hàng khá nhanh, sản phẩn nhận được đúng màu, bề ngoài ổn. chất lượng âm thanh khá tốt! thử nghe gọi thì không thấy chức năng này hoạt động. đây là chức năng mình rất cần nhưng đi lại đều không thực hiện được. tiki hỗ trợ mình nhé!",Delivery_Shipping,Positive
+3352501,855600,4,"mình nhận được hàng khá nhanh, sản phẩn nhận được đúng màu, bề ngoài ổn. chất lượng âm thanh khá tốt! thử nghe gọi thì không thấy chức năng này hoạt động. đây là chức năng mình rất cần nhưng đi lại đều không thực hiện được. tiki hỗ trợ mình nhé!",Product_Quality,Negative
+3352501,855600,4,"mình nhận được hàng khá nhanh, sản phẩn nhận được đúng màu, bề ngoài ổn. chất lượng âm thanh khá tốt! thử nghe gọi thì không thấy chức năng này hoạt động. đây là chức năng mình rất cần nhưng đi lại đều không thực hiện được. tiki hỗ trợ mình nhé!",Customer_Service,Neutral
+18492992,176899932,5,"quá đẹp cho con chuột với giá này (hiện tại 590k đã được giảm) cầm êm, mịn .. không tiếng kêu. cho ai thích yên lặng",Product_Quality,Positive
+18492992,176899932,5,"quá đẹp cho con chuột với giá này (hiện tại 590k đã được giảm) cầm êm, mịn .. không tiếng kêu. cho ai thích yên lặng",Price_Value,Positive
+6611943,416990,5,"đúng hàng chính hãng, thông số đúng theo mô tả, giá rẻ nhất thị trường.",Product_Quality,Positive
+6611943,416990,5,"đúng hàng chính hãng, thông số đúng theo mô tả, giá rẻ nhất thị trường.",Price_Value,Positive
+19957371,54665,5,"chuột dùng tốt, nhạy giao hàng nhanh chính hãng",Product_Quality,Positive
+19957371,54665,5,"chuột dùng tốt, nhạy giao hàng nhanh chính hãng",Delivery_Shipping,Positive
+17933148,1935009,5,tốt 5 sao cho sản phẩm với mức giá đưa ra !,Product_Quality,Positive
+17933148,1935009,5,tốt 5 sao cho sản phẩm với mức giá đưa ra !,Price_Value,Positive
+9680703,416613,4,ổn.còn bền không thi còn chưa biết nha,Other,Neutral
+12087604,416613,5,"giao hành đúng hẹn. sản phẩm đầy đủ cơ bản. mình mới cài đặt theo hướng dẫn, vào mạng ổn định. tuy nhiên nhìn sản phẩm không được mới, có thể do các bạn bỏ ra dán tem. tóm lại mình khá hài lòng!",Delivery_Shipping,Positive
+12087604,416613,5,"giao hành đúng hẹn. sản phẩm đầy đủ cơ bản. mình mới cài đặt theo hướng dẫn, vào mạng ổn định. tuy nhiên nhìn sản phẩm không được mới, có thể do các bạn bỏ ra dán tem. tóm lại mình khá hài lòng!",Product_Quality,Positive
+2947695,91191259,5,hàng tốt chất lượng đẹp giao nhanh giá cả phải chăng sẽ ủng hộ tiki nhiều nhiều,Product_Quality,Positive
+2947695,91191259,5,hàng tốt chất lượng đẹp giao nhanh giá cả phải chăng sẽ ủng hộ tiki nhiều nhiều,Delivery_Shipping,Positive
+2947695,91191259,5,hàng tốt chất lượng đẹp giao nhanh giá cả phải chăng sẽ ủng hộ tiki nhiều nhiều,Price_Value,Positive
+6739485,515550,4,"bàn phím và chuột hoạt động tốt sau mấy tuần sử dụng. chuột nhỏ, dùng nhiều mỏi tay. màu xanh xám chứ không phải đen. nên mua mk315 quiet combo đắt hơn xíu, cùng loại bàn phím nhưng chuột ổn hơn nhiều.",Product_Quality,Positive
+6739485,515550,4,"bàn phím và chuột hoạt động tốt sau mấy tuần sử dụng. chuột nhỏ, dùng nhiều mỏi tay. màu xanh xám chứ không phải đen. nên mua mk315 quiet combo đắt hơn xíu, cùng loại bàn phím nhưng chuột ổn hơn nhiều.",Price_Value,Neutral
+5825952,8378816,5,sản phẩm tốt vừa tầm giá. âm thanh thích hợp với không gian nhỏ.,Product_Quality,Positive
+5825952,8378816,5,sản phẩm tốt vừa tầm giá. âm thanh thích hợp với không gian nhỏ.,Price_Value,Positive
+7446007,359484,5,"cực kì hài lòng, nên phải lên đây viết luôn nhận xét dành cho anh em. về giao hàng thì mình đặt hôm chủ nhật thì sáng thứ hai đã có ngay luôn, nói chung là tốc độ giao hàng của tiki luôn làm mình ấn tượng. bàn phím được bọc kĩ lưỡng, đóng gói cẩn thận và bao bì đẹp - đúng chuẩn của logitech. về chất lượng thì mình có gõ thử thấy độ phản hồi của bàn phím cực tốt, hành trình phím tốt, phù hợp cho những người thích dùng để gõ văn bản như mình (dùng bàn phím laptop thì sợ hư sớm mất : ))) ), còn chơi game mình nghĩ cũng khá ổn. khuyên các anh em nào muốn mua bàn phím để sử dụng thì nên canh ngay đợt giảm để có giá tốt - mình mua được chỉ khoảng 150k tính cả giao hàng. chắc chắn sẽ giới thiệu cho bạn bè.",Delivery_Shipping,Positive
+7446007,359484,5,"cực kì hài lòng, nên phải lên đây viết luôn nhận xét dành cho anh em. về giao hàng thì mình đặt hôm chủ nhật thì sáng thứ hai đã có ngay luôn, nói chung là tốc độ giao hàng của tiki luôn làm mình ấn tượng. bàn phím được bọc kĩ lưỡng, đóng gói cẩn thận và bao bì đẹp - đúng chuẩn của logitech. về chất lượng thì mình có gõ thử thấy độ phản hồi của bàn phím cực tốt, hành trình phím tốt, phù hợp cho những người thích dùng để gõ văn bản như mình (dùng bàn phím laptop thì sợ hư sớm mất : ))) ), còn chơi game mình nghĩ cũng khá ổn. khuyên các anh em nào muốn mua bàn phím để sử dụng thì nên canh ngay đợt giảm để có giá tốt - mình mua được chỉ khoảng 150k tính cả giao hàng. chắc chắn sẽ giới thiệu cho bạn bè.",Packaging,Positive
+7446007,359484,5,"cực kì hài lòng, nên phải lên đây viết luôn nhận xét dành cho anh em. về giao hàng thì mình đặt hôm chủ nhật thì sáng thứ hai đã có ngay luôn, nói chung là tốc độ giao hàng của tiki luôn làm mình ấn tượng. bàn phím được bọc kĩ lưỡng, đóng gói cẩn thận và bao bì đẹp - đúng chuẩn của logitech. về chất lượng thì mình có gõ thử thấy độ phản hồi của bàn phím cực tốt, hành trình phím tốt, phù hợp cho những người thích dùng để gõ văn bản như mình (dùng bàn phím laptop thì sợ hư sớm mất : ))) ), còn chơi game mình nghĩ cũng khá ổn. khuyên các anh em nào muốn mua bàn phím để sử dụng thì nên canh ngay đợt giảm để có giá tốt - mình mua được chỉ khoảng 150k tính cả giao hàng. chắc chắn sẽ giới thiệu cho bạn bè.",Product_Quality,Positive
+7446007,359484,5,"cực kì hài lòng, nên phải lên đây viết luôn nhận xét dành cho anh em. về giao hàng thì mình đặt hôm chủ nhật thì sáng thứ hai đã có ngay luôn, nói chung là tốc độ giao hàng của tiki luôn làm mình ấn tượng. bàn phím được bọc kĩ lưỡng, đóng gói cẩn thận và bao bì đẹp - đúng chuẩn của logitech. về chất lượng thì mình có gõ thử thấy độ phản hồi của bàn phím cực tốt, hành trình phím tốt, phù hợp cho những người thích dùng để gõ văn bản như mình (dùng bàn phím laptop thì sợ hư sớm mất : ))) ), còn chơi game mình nghĩ cũng khá ổn. khuyên các anh em nào muốn mua bàn phím để sử dụng thì nên canh ngay đợt giảm để có giá tốt - mình mua được chỉ khoảng 150k tính cả giao hàng. chắc chắn sẽ giới thiệu cho bạn bè.",Price_Value,Positive
+2519043,8378816,5,"sản phẩm được đóng gói tốt. loa tốt trong tầm giá, nếu phòng rộng thì phải dùng loa công suất lớn hơn. chỉnh âm lượng, source input, bass dễ dàng, đặc biệt có điều khiển rất tiện. cảm ơn tiki!",Packaging,Positive
+2519043,8378816,5,"sản phẩm được đóng gói tốt. loa tốt trong tầm giá, nếu phòng rộng thì phải dùng loa công suất lớn hơn. chỉnh âm lượng, source input, bass dễ dàng, đặc biệt có điều khiển rất tiện. cảm ơn tiki!",Product_Quality,Positive
+2519043,8378816,5,"sản phẩm được đóng gói tốt. loa tốt trong tầm giá, nếu phòng rộng thì phải dùng loa công suất lớn hơn. chỉnh âm lượng, source input, bass dễ dàng, đặc biệt có điều khiển rất tiện. cảm ơn tiki!",Price_Value,Positive
+11991936,416990,5,"đơn vị vận chuyển gửi hàng nhanh hơn dự kiến. dùng thử bắt tín hiệu tốt, chưa kiểm tra thông số thực tế.",Delivery_Shipping,Positive
+11991936,416990,5,"đơn vị vận chuyển gửi hàng nhanh hơn dự kiến. dùng thử bắt tín hiệu tốt, chưa kiểm tra thông số thực tế.",Product_Quality,Positive
+14932375,855600,5,"tai nghe giao hàng nhanh như cơn gió, nghe êm ấm, thích hợp cho nghe và họp online",Delivery_Shipping,Positive
+14932375,855600,5,"tai nghe giao hàng nhanh như cơn gió, nghe êm ấm, thích hợp cho nghe và họp online",Product_Quality,Positive
+18261149,855600,5,"âm thanh tốt, không đau tai, chống ồn khá ổn ,,,,,",Product_Quality,Positive
+18045156,194860764,5,"hàng đóng gói cẩn thận, bass rõ nét. chơi game ổn",Packaging,Positive
+18045156,194860764,5,"hàng đóng gói cẩn thận, bass rõ nét. chơi game ổn",Product_Quality,Positive
+11232076,54665,5,"hàng giao nhanh, đúng hẹn. đóng gói kỹ, đúng chất lượng. hài lòng",Delivery_Shipping,Positive
+11232076,54665,5,"hàng giao nhanh, đúng hẹn. đóng gói kỹ, đúng chất lượng. hài lòng",Packaging,Positive
+11232076,54665,5,"hàng giao nhanh, đúng hẹn. đóng gói kỹ, đúng chất lượng. hài lòng",Product_Quality,Positive
+18567209,176899932,4,chuột đẹp. êm mượt. khá nhạy khi kết nối blutooth,Product_Quality,Positive
+9459345,6403893,5,ngon nhanh mà phí giao hàng cao qua 40k,Product_Quality,Positive
+9459345,6403893,5,ngon nhanh mà phí giao hàng cao qua 40k,Delivery_Shipping,Positive
+9459345,6403893,5,ngon nhanh mà phí giao hàng cao qua 40k,Price_Value,Negative
+5625581,8378816,5,giao hàng nhanh. ổn sản phẩm như hình ảnh rất tốt,Delivery_Shipping,Positive
+5625581,8378816,5,giao hàng nhanh. ổn sản phẩm như hình ảnh rất tốt,Product_Quality,Positive
+2362644,416990,5,"đóng gói cẩn thận. sử dụng ổn định, trừ việc thằng hàng xóm tối ngày xem phim nhạy cảm gây ảnh hưởng đến đường truyền :(",Packaging,Positive
+2362644,416990,5,"đóng gói cẩn thận. sử dụng ổn định, trừ việc thằng hàng xóm tối ngày xem phim nhạy cảm gây ảnh hưởng đến đường truyền :(",Product_Quality,Positive
+3696448,8378816,5,"remote loa bluetooth microlab m108-bình thường cửa hàng ơi có bán thêm remote không ạ, em lở làm mất nó rồi, nó tự đồng kết nối bluetootk không chuyển sang cái khác được ạ",Customer_Service,Neutral
+6230789,356188,5,"chuột dùng mượt mà, cầm nhẹ tay và khá là ôm lòng bàn tay. dây chuột khá là dài, khoảng trên 1.8m nút bấm nhẹ và nẩy. nút cuộn cảm giác từng nấc rõ ràng, tuy có tiếng kêu nhưng không quá ồn. với cái giá 70k thì chất lượng như vậy là quá ổn.",Product_Quality,Positive
+6230789,356188,5,"chuột dùng mượt mà, cầm nhẹ tay và khá là ôm lòng bàn tay. dây chuột khá là dài, khoảng trên 1.8m nút bấm nhẹ và nẩy. nút cuộn cảm giác từng nấc rõ ràng, tuy có tiếng kêu nhưng không quá ồn. với cái giá 70k thì chất lượng như vậy là quá ổn.",Price_Value,Positive
+15856755,356188,5,"giá cả hợp lí, giao nhanh, hàng logitech mua lần nào cũng ưng, chuột ổn nhưng hơi bị nhạy quá",Price_Value,Positive
+15856755,356188,5,"giá cả hợp lí, giao nhanh, hàng logitech mua lần nào cũng ưng, chuột ổn nhưng hơi bị nhạy quá",Delivery_Shipping,Positive
+15856755,356188,5,"giá cả hợp lí, giao nhanh, hàng logitech mua lần nào cũng ưng, chuột ổn nhưng hơi bị nhạy quá",Product_Quality,Positive
+13361673,123836523,5,"hàng giao quá nhanh luôn, nhưng mình mua mà không để ý là cổng c nên phải mua thêm dây sạc, hơi tốn kém chút nhưng khá hài lòng về sản phẩm. hàng mẫu mã đẹp, đóng gói cẩn thận và sạc đúng chất nhanh. hi vọng đẹp đi với bền",Delivery_Shipping,Positive
+13361673,123836523,5,"hàng giao quá nhanh luôn, nhưng mình mua mà không để ý là cổng c nên phải mua thêm dây sạc, hơi tốn kém chút nhưng khá hài lòng về sản phẩm. hàng mẫu mã đẹp, đóng gói cẩn thận và sạc đúng chất nhanh. hi vọng đẹp đi với bền",Product_Quality,Positive
+13361673,123836523,5,"hàng giao quá nhanh luôn, nhưng mình mua mà không để ý là cổng c nên phải mua thêm dây sạc, hơi tốn kém chút nhưng khá hài lòng về sản phẩm. hàng mẫu mã đẹp, đóng gói cẩn thận và sạc đúng chất nhanh. hi vọng đẹp đi với bền",Packaging,Positive
+13361673,123836523,5,"hàng giao quá nhanh luôn, nhưng mình mua mà không để ý là cổng c nên phải mua thêm dây sạc, hơi tốn kém chút nhưng khá hài lòng về sản phẩm. hàng mẫu mã đẹp, đóng gói cẩn thận và sạc đúng chất nhanh. hi vọng đẹp đi với bền",Price_Value,Negative
+7938525,515550,5,sau một thời gian sử dụng có đánh giá như sau. 1. đóng gói và giao hàng cẩn thận 2. chất liệu nhựa mịn đẹp cảm giác hàng tốt 3. dùng chơi game tốt (không so với sản phẩm chuyên game nhé) nói chung tầm tiền này thì không có gì để chê. đáng để mua nhé ace,Packaging,Positive
+7938525,515550,5,sau một thời gian sử dụng có đánh giá như sau. 1. đóng gói và giao hàng cẩn thận 2. chất liệu nhựa mịn đẹp cảm giác hàng tốt 3. dùng chơi game tốt (không so với sản phẩm chuyên game nhé) nói chung tầm tiền này thì không có gì để chê. đáng để mua nhé ace,Delivery_Shipping,Positive
+7938525,515550,5,sau một thời gian sử dụng có đánh giá như sau. 1. đóng gói và giao hàng cẩn thận 2. chất liệu nhựa mịn đẹp cảm giác hàng tốt 3. dùng chơi game tốt (không so với sản phẩm chuyên game nhé) nói chung tầm tiền này thì không có gì để chê. đáng để mua nhé ace,Product_Quality,Positive
+7938525,515550,5,sau một thời gian sử dụng có đánh giá như sau. 1. đóng gói và giao hàng cẩn thận 2. chất liệu nhựa mịn đẹp cảm giác hàng tốt 3. dùng chơi game tốt (không so với sản phẩm chuyên game nhé) nói chung tầm tiền này thì không có gì để chê. đáng để mua nhé ace,Price_Value,Positive
+3326205,91191259,5,sản phẩm sử dụng tốt nhưng giao hàng khá là trễ so với dự kiến tiki. vẫn thông cảm được vì đang trong tình hình dịch bệnh,Product_Quality,Positive
+3326205,91191259,5,sản phẩm sử dụng tốt nhưng giao hàng khá là trễ so với dự kiến tiki. vẫn thông cảm được vì đang trong tình hình dịch bệnh,Delivery_Shipping,Negative
+13993160,123836523,5,nhỏ gọn xịn xò chất lượng. chính hãng apple. mua sale 371k. giao hàng siêu nhanh trong 1 ngày. cảm ơn tiki trading!,Product_Quality,Positive
+13993160,123836523,5,nhỏ gọn xịn xò chất lượng. chính hãng apple. mua sale 371k. giao hàng siêu nhanh trong 1 ngày. cảm ơn tiki trading!,Price_Value,Positive
+13993160,123836523,5,nhỏ gọn xịn xò chất lượng. chính hãng apple. mua sale 371k. giao hàng siêu nhanh trong 1 ngày. cảm ơn tiki trading!,Delivery_Shipping,Positive
+13621543,515550,5,"bàn phím đẹp có 2 vết xước nhẹ, phím nhạy",Product_Quality,Positive
+8536577,416625,4,"hàng giao đúng mẫu, dùng được 1 tháng rồi vẫn thấy tốt. sóng mạnh xuyên được 1 tầng lầu.",Delivery_Shipping,Positive
+8536577,416625,4,"hàng giao đúng mẫu, dùng được 1 tháng rồi vẫn thấy tốt. sóng mạnh xuyên được 1 tầng lầu.",Product_Quality,Positive
+14691272,1935009,5,"các chức năng chuẩn như bản gốc mình từng có, chất liệu mịn, cầm chắc tay. giao nhanh. recommend cho anh em nào thích dùng tai nghe có dây.",Product_Quality,Positive
+14691272,1935009,5,"các chức năng chuẩn như bản gốc mình từng có, chất liệu mịn, cầm chắc tay. giao nhanh. recommend cho anh em nào thích dùng tai nghe có dây.",Delivery_Shipping,Positive
+15598474,359484,5,"dù bàn phím hơi to nên không được gọn, gõ có tiếng nhưng bù lại phím nhạy, không làm mỏi tay, giá này quá ổn, rất hợp với dân văn phòng, đáng mua",Product_Quality,Positive
+15598474,359484,5,"dù bàn phím hơi to nên không được gọn, gõ có tiếng nhưng bù lại phím nhạy, không làm mỏi tay, giá này quá ổn, rất hợp với dân văn phòng, đáng mua",Price_Value,Positive
+19360178,1935009,5,"tai nghe đẹp mê, giao nhanh quá, hộp cũng đẹp ạ",Product_Quality,Positive
+19360178,1935009,5,"tai nghe đẹp mê, giao nhanh quá, hộp cũng đẹp ạ",Delivery_Shipping,Positive
+19360178,1935009,5,"tai nghe đẹp mê, giao nhanh quá, hộp cũng đẹp ạ",Packaging,Positive
+4647430,515550,5,"sản phẩm rất tinh tế, nhất là cách gắn cục receiver và giao cho khách",Product_Quality,Positive
+4647430,515550,5,"sản phẩm rất tinh tế, nhất là cách gắn cục receiver và giao cho khách",Delivery_Shipping,Positive
+4721944,416613,5,dùng tốt lắm ạ. bằng truyền cực nhanh. xem phim thoải mái ạ,Product_Quality,Positive
+17153562,126697,5,"sản phẩm bền tốt, đã mua 3 cái, giá lại hạt rẻ",Product_Quality,Positive
+17153562,126697,5,"sản phẩm bền tốt, đã mua 3 cái, giá lại hạt rẻ",Price_Value,Positive
+4797464,416978,4,"ưu: nhỏ gọn rẻ nhược: có đèn nháy trông không được thẩm mỹ cho lắm. thỉnh thoảng bị đơ, rút ra cắm lại là ổn.",Product_Quality,Neutral
+4797464,416978,4,"ưu: nhỏ gọn rẻ nhược: có đèn nháy trông không được thẩm mỹ cho lắm. thỉnh thoảng bị đơ, rút ra cắm lại là ổn.",Price_Value,Positive
+4687398,416990,5,"sản phẩm giống mô tả, dễ sử dụng. tốt hay không cần phải có thời gian kiểm định.",Product_Quality,Neutral
+12426777,126697,4,"tai nghe ổn nhưng hơi nhỏ tiếng, điểm trừ không tăng âm lượng được",Product_Quality,Neutral
