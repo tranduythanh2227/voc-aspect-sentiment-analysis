@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1340.5377098529473,
+            "y": 0
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "d0016616-a94c-5005-aa23-7aa58dc3bad7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "dim_aspects",
+          "nodeLineageTag": "e6ed6774-52f3-59eb-bf5b-3b08055b174d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 213.31365505453431,
+            "y": 399.3123779704303
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "5359730d-57bc-5072-8743-12f985c14212",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1005.4112363456122,
+            "y": 130.85328276444034
+          },
+          "nodeIndex": "dim_products",
+          "nodeLineageTag": "d0e6c9f9-0b31-5b47-a601-b61d4b5d5b2d",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 602.75485183004207,
+            "y": 400.5769941825219
+          },
+          "nodeIndex": "fact_reviews",
+          "nodeLineageTag": "b8305ca3-ac62-513e-b57d-0a8fdc690e96",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 550.64002035036083,
+            "y": 0
+          },
+          "nodeIndex": "vw_fact_review_aspects",
+          "nodeLineageTag": "9b6e2ac9-5424-52e1-8937-5b8edbd18725",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 63.287087723234038,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

@@ -50,4 +50,5 @@ Verified live on **PostgreSQL 18 (`voc_absa`)** after **2 consecutive `run.py --
 | `Price_Value` NSS / Rating Gap | +77.00 / -0.61 | +77.00 / -0.61 | **0.00** |
 | `Other` NSS / Rating Gap | +39.43 / -0.86 | +39.43 / -0.86 | **0.00** |
 
-> *Live views verified:* `vw_dim_date` (`3,652` rows), `vw_fact_review_aspects` (`7,014` rows), `vw_aspect_pain_point_summary` (`6` rows), `vw_brand_aspect_nss` (`54` rows), `vw_monthly_aspect_trends` (`524` rows), `vw_rating_sentiment_mismatch` (`4,262` rows). Only Power BI Desktop GUI Refresh/PDF export remains a local Desktop step.
+> *Live views verified:* `vw_dim_date` (`3,652` rows), `vw_fact_review_aspects` (`7,014` rows), `vw_aspect_pain_point_summary` (`6` rows), `vw_brand_aspect_nss` (`54` rows), `vw_monthly_aspect_trends` (`524` rows), `vw_rating_sentiment_mismatch` (`4,262` rows).
+> *Power BI Desktop live Refresh verified (`0.00` variance vs PostgreSQL & Python):* `Total Valid Reviews = 4,262`, `Avg Star Rating = 4.41`, `Negative Review Rate = 24.96%`, `4–5★ Hidden Complaints = 568`, `Top Pain Point = Product Quality`. Screenshots and full PDF exported to `powerbi/screenshots/`.

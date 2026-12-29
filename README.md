@@ -64,7 +64,17 @@ Evaluated strictly on **180 hand-annotated Tiki reviews (`304` aspect pairs)** u
 
 ![Brand by Aspect Net Sentiment Score Heatmap](images/05_brand_aspect_nss_heatmap.png)
 
-*(Monthly trend chart available in [images/04_monthly_negative_trend.png](images/04_monthly_negative_trend.png); interactive 2-page dashboard in [powerbi/VoC_ABSA_Monitor.pbip](powerbi/VoC_ABSA_Monitor.pbip) — setup guide at [powerbi/powerbi_build_guide.md](powerbi/powerbi_build_guide.md).)*
+*(Monthly trend chart available in [images/04_monthly_negative_trend.png](images/04_monthly_negative_trend.png).)*
+
+### Power BI Dashboard (2-Page Interactive Monitor)
+
+![Power BI Dual-Fact Star Schema](powerbi/screenshots/star_schema.png)
+
+![Page 1: Sentiment Overview and Pain Point Matrix](powerbi/screenshots/page1_overview_matrix.png)
+
+![Page 2: Brand Deep-dive and Verbatim Explorer](powerbi/screenshots/page2_brand_verbatim.png)
+
+Interactive `.pbip` project: [powerbi/VoC_ABSA_Monitor.pbip](powerbi/VoC_ABSA_Monitor.pbip) · [Full Dashboard PDF](powerbi/screenshots/VoC_ABSA_Monitor.pdf) · [Build & Refresh Guide](powerbi/powerbi_build_guide.md)
 
 ## 5. Decision Playbook
 | Signal / Segment | Concrete Action & Owner | Primary KPI & Guardrail |
@@ -78,7 +88,7 @@ Evaluated strictly on **180 hand-annotated Tiki reviews (`304` aspect pairs)** u
 - Sample covers **20 Electronics & Accessories SKUs on 1 platform (Tiki)** capped at 500 reviews/SKU (skewed toward top-scored reviews).
 - Lightweight text-only ABSA cannot reliably resolve deep sarcasm or subtle mixed praise; `Other` class (`n=8`) has lower detection F1 (`0.375`).
 - Monthly trend series has low recent-month counts (partial boundary month `2026-12` excluded from active trend plots).
-- Live PostgreSQL 18 `UPSERT` (`voc_absa`, 2× idempotency verified) and `sql/reconciliation_check.sql` pass with **`0.00` variance** across all 6 analytical views; Power BI Desktop GUI Refresh/PDF export remains a local Desktop step.
+- **Full 4-layer reconciliation complete (`0.00` variance):** `PostgreSQL 18 (voc_absa) ↔ Python (summary.json) ↔ Power BI Desktop (Refresh verified: 4,262 / 4.41 ★ / 24.96% / 568) ↔ Docs`.
 
 ## 7. Repository Structure & Quickstart
 ```text
