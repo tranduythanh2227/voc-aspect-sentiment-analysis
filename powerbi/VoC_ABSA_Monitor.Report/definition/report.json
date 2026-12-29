@@ -53,7 +53,7 @@
       "items": [
         {
           "name": "VoCMonitorTheme",
-          "path": "VoCMonitorTheme.json",
+          "path": "VoCMonitorTheme",
           "type": "CustomTheme"
         }
       ]

@@ -85,3 +85,4 @@ table vw_fact_review_aspects
 	annotation PBI_NavigationStepName = Navigation
 
 	annotation PBI_ResultType = Table
+

@@ -63,3 +63,4 @@ table dim_date
 						"YearMonthSort", YEAR([Date]) * 100 + MONTH([Date]),
 						"IsCompleteMonth", ([Date] < LatestMonthStart) || (IsMaxMonthEnd && [Date] <= MaxDate)
 					)
+

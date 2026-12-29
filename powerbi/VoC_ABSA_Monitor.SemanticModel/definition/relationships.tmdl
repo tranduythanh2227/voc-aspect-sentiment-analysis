@@ -17,3 +17,4 @@ relationship a69db401-f1a2-5410-9435-d3d62645a037
 relationship 115802bc-9eda-5035-8a73-8b431a716df4
 	fromColumn: vw_fact_review_aspects.aspect_key
 	toColumn: dim_aspects.aspect_key
+

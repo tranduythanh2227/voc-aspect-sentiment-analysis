@@ -18,3 +18,6 @@ ref table dim_date
 ref table fact_reviews
 ref table vw_fact_review_aspects
 ref table _Measures
+
+ref cultureInfo en-US
+

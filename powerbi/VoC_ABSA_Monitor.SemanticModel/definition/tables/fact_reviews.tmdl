@@ -100,3 +100,4 @@ table fact_reviews
 	annotation PBI_NavigationStepName = Navigation
 
 	annotation PBI_ResultType = Table
+
