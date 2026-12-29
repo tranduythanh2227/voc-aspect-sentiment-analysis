@@ -32,9 +32,9 @@
 
 ## 4. Cross-Layer Reconciliation Evidence (`0.00` Variance)
 
-Verified across all **4,262 valid reviews** and **7,014 aspect mentions** by executing the exact SQL CTE view logic in SQLite against `fact_reviews.csv` and `fact_review_aspects.csv` (matching `sql/reconciliation_check.sql`):
+Verified live on **PostgreSQL 18 (`voc_absa`)** after **2 consecutive `run.py --stage load --from-raw all` runs** (idempotent counts: `dim_products=20`, `dim_aspects=6`, `fact_reviews=4,262`, `fact_review_aspects=7,014`, `etl_run_logs=1 -> 2` both `SUCCESS`) using `sql/reconciliation_check.sql` and cross-checked against `outputs/summary.json`:
 
-| Check | SQL Value | Python `summary.json` | Delta |
+| Check | Live PostgreSQL Value | Python `summary.json` | Delta |
 | :--- | ---: | ---: | ---: |
 | Duplicate `review_id` (`fact_reviews`) | 0 | 0 | **0** |
 | Duplicate `(review_id, aspect_key)` | 0 | 0 | **0** |
@@ -42,6 +42,7 @@ Verified across all **4,262 valid reviews** and **7,014 aspect mentions** by exe
 | Total Valid Reviews | 4,262 | 4,262 | **0** |
 | Avg Star Rating | 4.41 | 4.41 | **0.00** |
 | Total Aspect Mentions | 7,014 | 7,014 | **0** |
+| Hidden Complaints (4–5★) | 568 | 568 | **0** |
 | `Customer_Service` NSS / Rating Gap | +2.46 / -2.32 | +2.46 / -2.32 | **0.00** |
 | `Product_Quality` NSS / Rating Gap | +52.85 / -1.54 | +52.85 / -1.54 | **0.00** |
 | `Delivery_Shipping` NSS / Rating Gap | +65.84 / -1.20 | +65.84 / -1.20 | **0.00** |
@@ -49,4 +50,4 @@ Verified across all **4,262 valid reviews** and **7,014 aspect mentions** by exe
 | `Price_Value` NSS / Rating Gap | +77.00 / -0.61 | +77.00 / -0.61 | **0.00** |
 | `Other` NSS / Rating Gap | +39.43 / -0.86 | +39.43 / -0.86 | **0.00** |
 
-> *Environment note:* Live PostgreSQL `UPSERT` (`PostgresLoader`) and Power BI Desktop GUI Refresh/PDF export await user-provided local `.env` credentials and Desktop open; static SQL linting (`query_optimizer.py`), PBIP structural/DAX parity validation (`validate_pbip.py`), and Python/SQLite `0.00` reconciliation all pass cleanly offline.
+> *Live views verified:* `vw_dim_date` (`3,652` rows), `vw_fact_review_aspects` (`7,014` rows), `vw_aspect_pain_point_summary` (`6` rows), `vw_brand_aspect_nss` (`54` rows), `vw_monthly_aspect_trends` (`524` rows), `vw_rating_sentiment_mismatch` (`4,262` rows). Only Power BI Desktop GUI Refresh/PDF export remains a local Desktop step.

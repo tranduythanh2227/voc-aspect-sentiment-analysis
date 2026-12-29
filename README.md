@@ -78,7 +78,7 @@ Evaluated strictly on **180 hand-annotated Tiki reviews (`304` aspect pairs)** u
 - Sample covers **20 Electronics & Accessories SKUs on 1 platform (Tiki)** capped at 500 reviews/SKU (skewed toward top-scored reviews).
 - Lightweight text-only ABSA cannot reliably resolve deep sarcasm or subtle mixed praise; `Other` class (`n=8`) has lower detection F1 (`0.375`).
 - Monthly trend series has low recent-month counts (partial boundary month `2026-12` excluded from active trend plots).
-- Live PostgreSQL `UPSERT` and Power BI Desktop GUI Refresh/PDF export require local credentials (`.env`) and Power BI Desktop; SQL-vs-Python parity (`0.00` delta) and PBIP syntax are verified offline in CI/audit scripts.
+- Live PostgreSQL 18 `UPSERT` (`voc_absa`, 2× idempotency verified) and `sql/reconciliation_check.sql` pass with **`0.00` variance** across all 6 analytical views; Power BI Desktop GUI Refresh/PDF export remains a local Desktop step.
 
 ## 7. Repository Structure & Quickstart
 ```text
