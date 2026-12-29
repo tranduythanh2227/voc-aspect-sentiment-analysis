@@ -1,0 +1,6018 @@
+{
+  "generated_at_utc": "2026-12-29T23:26:53.737329+00:00",
+  "coverage": {
+    "sku_count": 20,
+    "brand_count": 9,
+    "min_review_date": "2017-12-15",
+    "max_review_date": "2026-12-29",
+    "latest_month_complete": false
+  },
+  "cleaning_report": {
+    "raw_rows": 9151,
+    "duplicates_removed": 0,
+    "invalid_meta_removed": 0,
+    "empty_or_short_removed": 4857,
+    "spam_coin_removed": 32,
+    "valid_rows": 4262,
+    "categories_normalized": 2040,
+    "orphan_product_keys": 0,
+    "total_dropped": 4889,
+    "valid_review_rate_pct": 46.57
+  },
+  "anchor_metrics": {
+    "raw_reviews": 9151,
+    "valid_reviews": 4262,
+    "valid_review_rate_pct": 46.57,
+    "total_aspect_mentions": 7014,
+    "avg_aspects_per_review": 1.65,
+    "avg_rating": 4.41,
+    "reviews_with_negative_aspect": 1064,
+    "negative_review_rate_pct": 24.96,
+    "high_rating_reviews_4_5": 3615,
+    "hidden_complaint_count": 568,
+    "hidden_complaint_rate_of_high_pct": 15.71,
+    "top_pain_point_aspect": "Product_Quality",
+    "top_pain_point_negative_count": 727,
+    "top_pain_point_negative_rate_pct": 21.03,
+    "worst_rating_gap_aspect": "Customer_Service",
+    "worst_rating_gap": -2.32
+  },
+  "rating_distribution": {
+    "1": 307,
+    "2": 126,
+    "3": 214,
+    "4": 484,
+    "5": 3131
+  },
+  "low_rating_complaint_share_pct": {
+    "Product_Quality": 59.01,
+    "Delivery_Shipping": 14.79,
+    "Packaging": 7.55,
+    "Price_Value": 4.01,
+    "Customer_Service": 10.79,
+    "Other": 3.85
+  },
+  "aspect_summary": [
+    {
+      "aspect_key": "Product_Quality",
+      "mention_count": 3457,
+      "positive_count": 2554,
+      "neutral_count": 176,
+      "negative_review_count": 727,
+      "mention_rate_pct": 81.11,
+      "positive_rate_pct": 73.88,
+      "neutral_rate_pct": 5.09,
+      "negative_rate_pct": 21.03,
+      "nss": 52.85,
+      "avg_rating_with_complaint": 3.13,
+      "avg_rating_without_complaint": 4.67,
+      "rating_gap": -1.54
+    },
+    {
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1256,
+      "positive_count": 1036,
+      "neutral_count": 11,
+      "negative_review_count": 209,
+      "mention_rate_pct": 29.47,
+      "positive_rate_pct": 82.48,
+      "neutral_rate_pct": 0.88,
+      "negative_rate_pct": 16.64,
+      "nss": 65.84,
+      "avg_rating_with_complaint": 3.27,
+      "avg_rating_without_complaint": 4.47,
+      "rating_gap": -1.2
+    },
+    {
+      "aspect_key": "Packaging",
+      "mention_count": 655,
+      "positive_count": 494,
+      "neutral_count": 5,
+      "negative_review_count": 156,
+      "mention_rate_pct": 15.37,
+      "positive_rate_pct": 75.42,
+      "neutral_rate_pct": 0.76,
+      "negative_rate_pct": 23.82,
+      "nss": 51.6,
+      "avg_rating_with_complaint": 3.74,
+      "avg_rating_without_complaint": 4.43,
+      "rating_gap": -0.69
+    },
+    {
+      "aspect_key": "Price_Value",
+      "mention_count": 900,
+      "positive_count": 777,
+      "neutral_count": 39,
+      "negative_review_count": 84,
+      "mention_rate_pct": 21.12,
+      "positive_rate_pct": 86.33,
+      "neutral_rate_pct": 4.33,
+      "negative_rate_pct": 9.33,
+      "nss": 77.0,
+      "avg_rating_with_complaint": 3.81,
+      "avg_rating_without_complaint": 4.42,
+      "rating_gap": -0.61
+    },
+    {
+      "aspect_key": "Customer_Service",
+      "mention_count": 325,
+      "positive_count": 99,
+      "neutral_count": 135,
+      "negative_review_count": 91,
+      "mention_rate_pct": 7.63,
+      "positive_rate_pct": 30.46,
+      "neutral_rate_pct": 41.54,
+      "negative_rate_pct": 28.0,
+      "nss": 2.46,
+      "avg_rating_with_complaint": 2.14,
+      "avg_rating_without_complaint": 4.46,
+      "rating_gap": -2.32
+    },
+    {
+      "aspect_key": "Other",
+      "mention_count": 421,
+      "positive_count": 228,
+      "neutral_count": 131,
+      "negative_review_count": 62,
+      "mention_rate_pct": 9.88,
+      "positive_rate_pct": 54.16,
+      "neutral_rate_pct": 31.12,
+      "negative_rate_pct": 14.73,
+      "nss": 39.43,
+      "avg_rating_with_complaint": 3.56,
+      "avg_rating_without_complaint": 4.42,
+      "rating_gap": -0.86
+    }
+  ],
+  "brand_summary": [
+    {
+      "brand": "Logitech",
+      "valid_reviews": 1267,
+      "avg_rating": 4.45,
+      "negative_review_rate_pct": 23.99,
+      "hidden_complaint_count": 162
+    },
+    {
+      "brand": "TP-Link",
+      "valid_reviews": 900,
+      "avg_rating": 4.3,
+      "negative_review_rate_pct": 26.67,
+      "hidden_complaint_count": 116
+    },
+    {
+      "brand": "Sony",
+      "valid_reviews": 558,
+      "avg_rating": 4.37,
+      "negative_review_rate_pct": 28.67,
+      "hidden_complaint_count": 91
+    },
+    {
+      "brand": "Apple",
+      "valid_reviews": 509,
+      "avg_rating": 4.67,
+      "negative_review_rate_pct": 19.65,
+      "hidden_complaint_count": 72
+    },
+    {
+      "brand": "Microlab",
+      "valid_reviews": 441,
+      "avg_rating": 4.09,
+      "negative_review_rate_pct": 32.65,
+      "hidden_complaint_count": 64
+    },
+    {
+      "brand": "UGREEN",
+      "valid_reviews": 195,
+      "avg_rating": 4.78,
+      "negative_review_rate_pct": 12.31,
+      "hidden_complaint_count": 20
+    },
+    {
+      "brand": "Baseus",
+      "valid_reviews": 159,
+      "avg_rating": 4.38,
+      "negative_review_rate_pct": 27.67,
+      "hidden_complaint_count": 21
+    },
+    {
+      "brand": "FIRO",
+      "valid_reviews": 139,
+      "avg_rating": 4.42,
+      "negative_review_rate_pct": 15.83,
+      "hidden_complaint_count": 5
+    },
+    {
+      "brand": "ROCK SPACE",
+      "valid_reviews": 94,
+      "avg_rating": 4.45,
+      "negative_review_rate_pct": 27.66,
+      "hidden_complaint_count": 17
+    }
+  ],
+  "price_tier_summary": [
+    {
+      "price_tier": "Budget",
+      "valid_reviews": 2340,
+      "avg_rating": 4.45,
+      "negative_review_rate_pct": 24.49
+    },
+    {
+      "price_tier": "Mid-range",
+      "valid_reviews": 1922,
+      "avg_rating": 4.35,
+      "negative_review_rate_pct": 25.55
+    }
+  ],
+  "brand_aspect_nss": [
+    {
+      "brand": "Apple",
+      "aspect_key": "Customer_Service",
+      "mention_count": 34,
+      "positive_count": 13,
+      "neutral_count": 11,
+      "negative_count": 10,
+      "negative_rate_pct": 29.41,
+      "nss": 8.82
+    },
+    {
+      "brand": "Apple",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 195,
+      "positive_count": 169,
+      "neutral_count": 3,
+      "negative_count": 23,
+      "negative_rate_pct": 11.79,
+      "nss": 74.87
+    },
+    {
+      "brand": "Apple",
+      "aspect_key": "Other",
+      "mention_count": 36,
+      "positive_count": 21,
+      "neutral_count": 9,
+      "negative_count": 6,
+      "negative_rate_pct": 16.67,
+      "nss": 41.67
+    },
+    {
+      "brand": "Apple",
+      "aspect_key": "Packaging",
+      "mention_count": 142,
+      "positive_count": 108,
+      "neutral_count": 3,
+      "negative_count": 31,
+      "negative_rate_pct": 21.83,
+      "nss": 54.23
+    },
+    {
+      "brand": "Apple",
+      "aspect_key": "Price_Value",
+      "mention_count": 106,
+      "positive_count": 93,
+      "neutral_count": 3,
+      "negative_count": 10,
+      "negative_rate_pct": 9.43,
+      "nss": 78.3
+    },
+    {
+      "brand": "Apple",
+      "aspect_key": "Product_Quality",
+      "mention_count": 413,
+      "positive_count": 346,
+      "neutral_count": 16,
+      "negative_count": 51,
+      "negative_rate_pct": 12.35,
+      "nss": 71.43
+    },
+    {
+      "brand": "Baseus",
+      "aspect_key": "Customer_Service",
+      "mention_count": 13,
+      "positive_count": 5,
+      "neutral_count": 4,
+      "negative_count": 4,
+      "negative_rate_pct": 30.77,
+      "nss": 7.69
+    },
+    {
+      "brand": "Baseus",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 42,
+      "positive_count": 33,
+      "neutral_count": 1,
+      "negative_count": 8,
+      "negative_rate_pct": 19.05,
+      "nss": 59.52
+    },
+    {
+      "brand": "Baseus",
+      "aspect_key": "Other",
+      "mention_count": 25,
+      "positive_count": 16,
+      "neutral_count": 4,
+      "negative_count": 5,
+      "negative_rate_pct": 20.0,
+      "nss": 44.0
+    },
+    {
+      "brand": "Baseus",
+      "aspect_key": "Packaging",
+      "mention_count": 24,
+      "positive_count": 17,
+      "neutral_count": 0,
+      "negative_count": 7,
+      "negative_rate_pct": 29.17,
+      "nss": 41.67
+    },
+    {
+      "brand": "Baseus",
+      "aspect_key": "Price_Value",
+      "mention_count": 19,
+      "positive_count": 15,
+      "neutral_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 15.79,
+      "nss": 63.16
+    },
+    {
+      "brand": "Baseus",
+      "aspect_key": "Product_Quality",
+      "mention_count": 117,
+      "positive_count": 88,
+      "neutral_count": 1,
+      "negative_count": 28,
+      "negative_rate_pct": 23.93,
+      "nss": 51.28
+    },
+    {
+      "brand": "FIRO",
+      "aspect_key": "Customer_Service",
+      "mention_count": 6,
+      "positive_count": 3,
+      "neutral_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 33.33,
+      "nss": 16.67
+    },
+    {
+      "brand": "FIRO",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 38,
+      "positive_count": 37,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 2.63,
+      "nss": 94.74
+    },
+    {
+      "brand": "FIRO",
+      "aspect_key": "Other",
+      "mention_count": 11,
+      "positive_count": 6,
+      "neutral_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 54.55
+    },
+    {
+      "brand": "FIRO",
+      "aspect_key": "Packaging",
+      "mention_count": 23,
+      "positive_count": 22,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 4.35,
+      "nss": 91.3
+    },
+    {
+      "brand": "FIRO",
+      "aspect_key": "Price_Value",
+      "mention_count": 48,
+      "positive_count": 45,
+      "neutral_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 4.17,
+      "nss": 89.58
+    },
+    {
+      "brand": "FIRO",
+      "aspect_key": "Product_Quality",
+      "mention_count": 124,
+      "positive_count": 99,
+      "neutral_count": 5,
+      "negative_count": 20,
+      "negative_rate_pct": 16.13,
+      "nss": 63.71
+    },
+    {
+      "brand": "Logitech",
+      "aspect_key": "Customer_Service",
+      "mention_count": 110,
+      "positive_count": 34,
+      "neutral_count": 42,
+      "negative_count": 34,
+      "negative_rate_pct": 30.91,
+      "nss": 0.0
+    },
+    {
+      "brand": "Logitech",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 408,
+      "positive_count": 341,
+      "neutral_count": 3,
+      "negative_count": 64,
+      "negative_rate_pct": 15.69,
+      "nss": 67.89
+    },
+    {
+      "brand": "Logitech",
+      "aspect_key": "Other",
+      "mention_count": 90,
+      "positive_count": 46,
+      "neutral_count": 29,
+      "negative_count": 15,
+      "negative_rate_pct": 16.67,
+      "nss": 34.44
+    },
+    {
+      "brand": "Logitech",
+      "aspect_key": "Packaging",
+      "mention_count": 175,
+      "positive_count": 130,
+      "neutral_count": 1,
+      "negative_count": 44,
+      "negative_rate_pct": 25.14,
+      "nss": 49.14
+    },
+    {
+      "brand": "Logitech",
+      "aspect_key": "Price_Value",
+      "mention_count": 281,
+      "positive_count": 245,
+      "neutral_count": 12,
+      "negative_count": 24,
+      "negative_rate_pct": 8.54,
+      "nss": 78.65
+    },
+    {
+      "brand": "Logitech",
+      "aspect_key": "Product_Quality",
+      "mention_count": 1058,
+      "positive_count": 797,
+      "neutral_count": 57,
+      "negative_count": 204,
+      "negative_rate_pct": 19.28,
+      "nss": 56.05
+    },
+    {
+      "brand": "Microlab",
+      "aspect_key": "Customer_Service",
+      "mention_count": 45,
+      "positive_count": 6,
+      "neutral_count": 26,
+      "negative_count": 13,
+      "negative_rate_pct": 28.89,
+      "nss": -15.56
+    },
+    {
+      "brand": "Microlab",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 117,
+      "positive_count": 89,
+      "neutral_count": 3,
+      "negative_count": 25,
+      "negative_rate_pct": 21.37,
+      "nss": 54.7
+    },
+    {
+      "brand": "Microlab",
+      "aspect_key": "Other",
+      "mention_count": 54,
+      "positive_count": 29,
+      "neutral_count": 16,
+      "negative_count": 9,
+      "negative_rate_pct": 16.67,
+      "nss": 37.04
+    },
+    {
+      "brand": "Microlab",
+      "aspect_key": "Packaging",
+      "mention_count": 54,
+      "positive_count": 40,
+      "neutral_count": 0,
+      "negative_count": 14,
+      "negative_rate_pct": 25.93,
+      "nss": 48.15
+    },
+    {
+      "brand": "Microlab",
+      "aspect_key": "Price_Value",
+      "mention_count": 132,
+      "positive_count": 116,
+      "neutral_count": 7,
+      "negative_count": 9,
+      "negative_rate_pct": 6.82,
+      "nss": 81.06
+    },
+    {
+      "brand": "Microlab",
+      "aspect_key": "Product_Quality",
+      "mention_count": 362,
+      "positive_count": 230,
+      "neutral_count": 30,
+      "negative_count": 102,
+      "negative_rate_pct": 28.18,
+      "nss": 35.36
+    },
+    {
+      "brand": "ROCK SPACE",
+      "aspect_key": "Customer_Service",
+      "mention_count": 9,
+      "positive_count": 6,
+      "neutral_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 55.56
+    },
+    {
+      "brand": "ROCK SPACE",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 17,
+      "positive_count": 15,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 11.76,
+      "nss": 76.47
+    },
+    {
+      "brand": "ROCK SPACE",
+      "aspect_key": "Other",
+      "mention_count": 10,
+      "positive_count": 3,
+      "neutral_count": 6,
+      "negative_count": 1,
+      "negative_rate_pct": 10.0,
+      "nss": 20.0
+    },
+    {
+      "brand": "ROCK SPACE",
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 9,
+      "neutral_count": 0,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "brand": "ROCK SPACE",
+      "aspect_key": "Price_Value",
+      "mention_count": 19,
+      "positive_count": 16,
+      "neutral_count": 0,
+      "negative_count": 3,
+      "negative_rate_pct": 15.79,
+      "nss": 68.42
+    },
+    {
+      "brand": "ROCK SPACE",
+      "aspect_key": "Product_Quality",
+      "mention_count": 77,
+      "positive_count": 51,
+      "neutral_count": 3,
+      "negative_count": 23,
+      "negative_rate_pct": 29.87,
+      "nss": 36.36
+    },
+    {
+      "brand": "Sony",
+      "aspect_key": "Customer_Service",
+      "mention_count": 30,
+      "positive_count": 13,
+      "neutral_count": 11,
+      "negative_count": 6,
+      "negative_rate_pct": 20.0,
+      "nss": 23.33
+    },
+    {
+      "brand": "Sony",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 153,
+      "positive_count": 112,
+      "neutral_count": 1,
+      "negative_count": 40,
+      "negative_rate_pct": 26.14,
+      "nss": 47.06
+    },
+    {
+      "brand": "Sony",
+      "aspect_key": "Other",
+      "mention_count": 42,
+      "positive_count": 22,
+      "neutral_count": 15,
+      "negative_count": 5,
+      "negative_rate_pct": 11.9,
+      "nss": 40.48
+    },
+    {
+      "brand": "Sony",
+      "aspect_key": "Packaging",
+      "mention_count": 81,
+      "positive_count": 50,
+      "neutral_count": 0,
+      "negative_count": 31,
+      "negative_rate_pct": 38.27,
+      "nss": 23.46
+    },
+    {
+      "brand": "Sony",
+      "aspect_key": "Price_Value",
+      "mention_count": 153,
+      "positive_count": 130,
+      "neutral_count": 7,
+      "negative_count": 16,
+      "negative_rate_pct": 10.46,
+      "nss": 74.51
+    },
+    {
+      "brand": "Sony",
+      "aspect_key": "Product_Quality",
+      "mention_count": 485,
+      "positive_count": 350,
+      "neutral_count": 31,
+      "negative_count": 104,
+      "negative_rate_pct": 21.44,
+      "nss": 50.72
+    },
+    {
+      "brand": "TP-Link",
+      "aspect_key": "Customer_Service",
+      "mention_count": 76,
+      "positive_count": 18,
+      "neutral_count": 38,
+      "negative_count": 20,
+      "negative_rate_pct": 26.32,
+      "nss": -2.63
+    },
+    {
+      "brand": "TP-Link",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 235,
+      "positive_count": 195,
+      "neutral_count": 0,
+      "negative_count": 40,
+      "negative_rate_pct": 17.02,
+      "nss": 65.96
+    },
+    {
+      "brand": "TP-Link",
+      "aspect_key": "Other",
+      "mention_count": 114,
+      "positive_count": 66,
+      "neutral_count": 31,
+      "negative_count": 17,
+      "negative_rate_pct": 14.91,
+      "nss": 42.98
+    },
+    {
+      "brand": "TP-Link",
+      "aspect_key": "Packaging",
+      "mention_count": 122,
+      "positive_count": 99,
+      "neutral_count": 1,
+      "negative_count": 22,
+      "negative_rate_pct": 18.03,
+      "nss": 63.11
+    },
+    {
+      "brand": "TP-Link",
+      "aspect_key": "Price_Value",
+      "mention_count": 122,
+      "positive_count": 101,
+      "neutral_count": 7,
+      "negative_count": 14,
+      "negative_rate_pct": 11.48,
+      "nss": 71.31
+    },
+    {
+      "brand": "TP-Link",
+      "aspect_key": "Product_Quality",
+      "mention_count": 678,
+      "positive_count": 465,
+      "neutral_count": 30,
+      "negative_count": 183,
+      "negative_rate_pct": 26.99,
+      "nss": 41.59
+    },
+    {
+      "brand": "UGREEN",
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "brand": "UGREEN",
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 51,
+      "positive_count": 45,
+      "neutral_count": 0,
+      "negative_count": 6,
+      "negative_rate_pct": 11.76,
+      "nss": 76.47
+    },
+    {
+      "brand": "UGREEN",
+      "aspect_key": "Other",
+      "mention_count": 39,
+      "positive_count": 19,
+      "neutral_count": 16,
+      "negative_count": 4,
+      "negative_rate_pct": 10.26,
+      "nss": 38.46
+    },
+    {
+      "brand": "UGREEN",
+      "aspect_key": "Packaging",
+      "mention_count": 22,
+      "positive_count": 19,
+      "neutral_count": 0,
+      "negative_count": 3,
+      "negative_rate_pct": 13.64,
+      "nss": 72.73
+    },
+    {
+      "brand": "UGREEN",
+      "aspect_key": "Price_Value",
+      "mention_count": 20,
+      "positive_count": 16,
+      "neutral_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 15.0,
+      "nss": 65.0
+    },
+    {
+      "brand": "UGREEN",
+      "aspect_key": "Product_Quality",
+      "mention_count": 143,
+      "positive_count": 128,
+      "neutral_count": 3,
+      "negative_count": 12,
+      "negative_rate_pct": 8.39,
+      "nss": 81.12
+    }
+  ],
+  "monthly_trends": [
+    {
+      "year_month": "2017-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2017-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2017-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2017-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2017-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-01",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 66.67,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2018-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2018-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 66.67,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2018-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2018-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-06",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-06",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2018-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2018-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2018-10",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2018-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 75.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2018-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 3,
+      "negative_count": 3,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2018-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2018-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 75.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2018-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2018-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2018-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 4,
+      "negative_count": 2,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2019-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-03",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 1,
+      "negative_count": 4,
+      "negative_rate_pct": 80.0,
+      "nss": -60.0
+    },
+    {
+      "year_month": "2019-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 6,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 7,
+      "positive_count": 4,
+      "negative_count": 3,
+      "negative_rate_pct": 42.86,
+      "nss": 14.29
+    },
+    {
+      "year_month": "2019-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2019-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 7,
+      "positive_count": 5,
+      "negative_count": 2,
+      "negative_rate_pct": 28.57,
+      "nss": 42.86
+    },
+    {
+      "year_month": "2019-05",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 0,
+      "negative_count": 3,
+      "negative_rate_pct": 75.0,
+      "nss": -75.0
+    },
+    {
+      "year_month": "2019-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-05",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2019-05",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2019-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 11,
+      "positive_count": 1,
+      "negative_count": 8,
+      "negative_rate_pct": 72.73,
+      "nss": -63.64
+    },
+    {
+      "year_month": "2019-06",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-06",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 1,
+      "negative_count": 4,
+      "negative_rate_pct": 66.67,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2019-07",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-07",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 2,
+      "negative_count": 3,
+      "negative_rate_pct": 50.0,
+      "nss": -16.67
+    },
+    {
+      "year_month": "2019-08",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2019-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 9,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 77.78
+    },
+    {
+      "year_month": "2019-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 6,
+      "positive_count": 4,
+      "negative_count": 2,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2019-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 22,
+      "positive_count": 11,
+      "negative_count": 8,
+      "negative_rate_pct": 36.36,
+      "nss": 13.64
+    },
+    {
+      "year_month": "2019-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 10,
+      "positive_count": 6,
+      "negative_count": 4,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2019-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2019-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2019-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 17,
+      "positive_count": 16,
+      "negative_count": 1,
+      "negative_rate_pct": 5.88,
+      "nss": 88.24
+    },
+    {
+      "year_month": "2019-10",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2019-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2019-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2019-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 15,
+      "positive_count": 8,
+      "negative_count": 7,
+      "negative_rate_pct": 46.67,
+      "nss": 6.67
+    },
+    {
+      "year_month": "2019-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2019-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2019-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2019-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 5,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 80.0
+    },
+    {
+      "year_month": "2019-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 17,
+      "positive_count": 11,
+      "negative_count": 6,
+      "negative_rate_pct": 35.29,
+      "nss": 29.41
+    },
+    {
+      "year_month": "2019-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 25.0
+    },
+    {
+      "year_month": "2019-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 10,
+      "positive_count": 7,
+      "negative_count": 3,
+      "negative_rate_pct": 30.0,
+      "nss": 40.0
+    },
+    {
+      "year_month": "2019-12",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2019-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 8,
+      "positive_count": 6,
+      "negative_count": 2,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2019-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 9,
+      "positive_count": 9,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2019-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 22,
+      "positive_count": 14,
+      "negative_count": 7,
+      "negative_rate_pct": 31.82,
+      "nss": 31.82
+    },
+    {
+      "year_month": "2020-01",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": -25.0
+    },
+    {
+      "year_month": "2020-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 14,
+      "positive_count": 11,
+      "negative_count": 3,
+      "negative_rate_pct": 21.43,
+      "nss": 57.14
+    },
+    {
+      "year_month": "2020-01",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 11,
+      "positive_count": 9,
+      "negative_count": 1,
+      "negative_rate_pct": 9.09,
+      "nss": 72.73
+    },
+    {
+      "year_month": "2020-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 26,
+      "positive_count": 17,
+      "negative_count": 9,
+      "negative_rate_pct": 34.62,
+      "nss": 30.77
+    },
+    {
+      "year_month": "2020-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 5,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 20.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-02",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 19,
+      "positive_count": 15,
+      "negative_count": 4,
+      "negative_rate_pct": 21.05,
+      "nss": 57.89
+    },
+    {
+      "year_month": "2020-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2020-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 10,
+      "positive_count": 7,
+      "negative_count": 2,
+      "negative_rate_pct": 20.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2020-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 17,
+      "positive_count": 15,
+      "negative_count": 1,
+      "negative_rate_pct": 5.88,
+      "nss": 82.35
+    },
+    {
+      "year_month": "2020-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 48,
+      "positive_count": 33,
+      "negative_count": 13,
+      "negative_rate_pct": 27.08,
+      "nss": 41.67
+    },
+    {
+      "year_month": "2020-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 12,
+      "positive_count": 5,
+      "negative_count": 5,
+      "negative_rate_pct": 41.67,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 21,
+      "positive_count": 17,
+      "negative_count": 4,
+      "negative_rate_pct": 19.05,
+      "nss": 61.9
+    },
+    {
+      "year_month": "2020-03",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-03",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 9,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 77.78
+    },
+    {
+      "year_month": "2020-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 15,
+      "positive_count": 13,
+      "negative_count": 2,
+      "negative_rate_pct": 13.33,
+      "nss": 73.33
+    },
+    {
+      "year_month": "2020-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 41,
+      "positive_count": 32,
+      "negative_count": 8,
+      "negative_rate_pct": 19.51,
+      "nss": 58.54
+    },
+    {
+      "year_month": "2020-04",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 11,
+      "positive_count": 3,
+      "negative_count": 3,
+      "negative_rate_pct": 27.27,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 25,
+      "positive_count": 22,
+      "negative_count": 3,
+      "negative_rate_pct": 12.0,
+      "nss": 76.0
+    },
+    {
+      "year_month": "2020-04",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2020-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 15,
+      "positive_count": 12,
+      "negative_count": 3,
+      "negative_rate_pct": 20.0,
+      "nss": 60.0
+    },
+    {
+      "year_month": "2020-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 15,
+      "positive_count": 14,
+      "negative_count": 1,
+      "negative_rate_pct": 6.67,
+      "nss": 86.67
+    },
+    {
+      "year_month": "2020-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 52,
+      "positive_count": 34,
+      "negative_count": 15,
+      "negative_rate_pct": 28.85,
+      "nss": 36.54
+    },
+    {
+      "year_month": "2020-05",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 5,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": -40.0
+    },
+    {
+      "year_month": "2020-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 16,
+      "positive_count": 14,
+      "negative_count": 2,
+      "negative_rate_pct": 12.5,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2020-05",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-05",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 10,
+      "positive_count": 8,
+      "negative_count": 2,
+      "negative_rate_pct": 20.0,
+      "nss": 60.0
+    },
+    {
+      "year_month": "2020-05",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 8,
+      "positive_count": 7,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 87.5
+    },
+    {
+      "year_month": "2020-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 26,
+      "positive_count": 14,
+      "negative_count": 6,
+      "negative_rate_pct": 23.08,
+      "nss": 30.77
+    },
+    {
+      "year_month": "2020-06",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 8,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 25.0,
+      "nss": -25.0
+    },
+    {
+      "year_month": "2020-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 14,
+      "positive_count": 7,
+      "negative_count": 7,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-06",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 75.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2020-06",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 5,
+      "positive_count": 4,
+      "negative_count": 1,
+      "negative_rate_pct": 20.0,
+      "nss": 60.0
+    },
+    {
+      "year_month": "2020-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 27,
+      "positive_count": 12,
+      "negative_count": 11,
+      "negative_rate_pct": 40.74,
+      "nss": 3.7
+    },
+    {
+      "year_month": "2020-07",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2020-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 10,
+      "positive_count": 6,
+      "negative_count": 4,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2020-07",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 9,
+      "positive_count": 7,
+      "negative_count": 2,
+      "negative_rate_pct": 22.22,
+      "nss": 55.56
+    },
+    {
+      "year_month": "2020-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 15,
+      "positive_count": 9,
+      "negative_count": 4,
+      "negative_rate_pct": 26.67,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2020-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 30,
+      "positive_count": 18,
+      "negative_count": 9,
+      "negative_rate_pct": 30.0,
+      "nss": 30.0
+    },
+    {
+      "year_month": "2020-08",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 12,
+      "positive_count": 10,
+      "negative_count": 2,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2020-08",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2020-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 11,
+      "positive_count": 11,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 36,
+      "positive_count": 23,
+      "negative_count": 12,
+      "negative_rate_pct": 33.33,
+      "nss": 30.56
+    },
+    {
+      "year_month": "2020-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 6,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 16.67
+    },
+    {
+      "year_month": "2020-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 12,
+      "positive_count": 11,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 83.33
+    },
+    {
+      "year_month": "2020-09",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 66.67,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2020-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 11,
+      "positive_count": 9,
+      "negative_count": 2,
+      "negative_rate_pct": 18.18,
+      "nss": 63.64
+    },
+    {
+      "year_month": "2020-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 15,
+      "positive_count": 13,
+      "negative_count": 2,
+      "negative_rate_pct": 13.33,
+      "nss": 73.33
+    },
+    {
+      "year_month": "2020-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 44,
+      "positive_count": 30,
+      "negative_count": 11,
+      "negative_rate_pct": 25.0,
+      "nss": 43.18
+    },
+    {
+      "year_month": "2020-10",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 25.0
+    },
+    {
+      "year_month": "2020-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 18,
+      "positive_count": 14,
+      "negative_count": 4,
+      "negative_rate_pct": 22.22,
+      "nss": 55.56
+    },
+    {
+      "year_month": "2020-10",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 9,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2020-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 12,
+      "positive_count": 9,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2020-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 40,
+      "positive_count": 33,
+      "negative_count": 5,
+      "negative_rate_pct": 12.5,
+      "nss": 70.0
+    },
+    {
+      "year_month": "2020-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": -25.0
+    },
+    {
+      "year_month": "2020-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 24,
+      "positive_count": 19,
+      "negative_count": 5,
+      "negative_rate_pct": 20.83,
+      "nss": 58.33
+    },
+    {
+      "year_month": "2020-11",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 6,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 16.67
+    },
+    {
+      "year_month": "2020-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 10,
+      "positive_count": 7,
+      "negative_count": 3,
+      "negative_rate_pct": 30.0,
+      "nss": 40.0
+    },
+    {
+      "year_month": "2020-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 15,
+      "positive_count": 13,
+      "negative_count": 1,
+      "negative_rate_pct": 6.67,
+      "nss": 80.0
+    },
+    {
+      "year_month": "2020-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 45,
+      "positive_count": 28,
+      "negative_count": 15,
+      "negative_rate_pct": 33.33,
+      "nss": 28.89
+    },
+    {
+      "year_month": "2020-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 5,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 20.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2020-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 22,
+      "positive_count": 15,
+      "negative_count": 6,
+      "negative_rate_pct": 27.27,
+      "nss": 40.91
+    },
+    {
+      "year_month": "2020-12",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2020-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 14,
+      "positive_count": 11,
+      "negative_count": 3,
+      "negative_rate_pct": 21.43,
+      "nss": 57.14
+    },
+    {
+      "year_month": "2020-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 22,
+      "positive_count": 18,
+      "negative_count": 3,
+      "negative_rate_pct": 13.64,
+      "nss": 68.18
+    },
+    {
+      "year_month": "2020-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 62,
+      "positive_count": 38,
+      "negative_count": 20,
+      "negative_rate_pct": 32.26,
+      "nss": 29.03
+    },
+    {
+      "year_month": "2021-01",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2021-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 15,
+      "positive_count": 11,
+      "negative_count": 4,
+      "negative_rate_pct": 26.67,
+      "nss": 46.67
+    },
+    {
+      "year_month": "2021-01",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 7,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 28.57,
+      "nss": 14.29
+    },
+    {
+      "year_month": "2021-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 8,
+      "negative_count": 4,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2021-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 12,
+      "positive_count": 7,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2021-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 44,
+      "positive_count": 28,
+      "negative_count": 11,
+      "negative_rate_pct": 25.0,
+      "nss": 38.64
+    },
+    {
+      "year_month": "2021-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 8,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 25.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2021-02",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 25,
+      "positive_count": 21,
+      "negative_count": 3,
+      "negative_rate_pct": 12.0,
+      "nss": 72.0
+    },
+    {
+      "year_month": "2021-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 8,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2021-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 16,
+      "positive_count": 10,
+      "negative_count": 6,
+      "negative_rate_pct": 37.5,
+      "nss": 25.0
+    },
+    {
+      "year_month": "2021-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 14,
+      "positive_count": 14,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2021-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 52,
+      "positive_count": 36,
+      "negative_count": 10,
+      "negative_rate_pct": 19.23,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2021-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 7,
+      "positive_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 42.86,
+      "nss": -28.57
+    },
+    {
+      "year_month": "2021-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 26,
+      "positive_count": 24,
+      "negative_count": 2,
+      "negative_rate_pct": 7.69,
+      "nss": 84.62
+    },
+    {
+      "year_month": "2021-03",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 6,
+      "positive_count": 1,
+      "negative_count": 3,
+      "negative_rate_pct": 50.0,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2021-03",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 19,
+      "positive_count": 10,
+      "negative_count": 9,
+      "negative_rate_pct": 47.37,
+      "nss": 5.26
+    },
+    {
+      "year_month": "2021-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 13,
+      "positive_count": 12,
+      "negative_count": 1,
+      "negative_rate_pct": 7.69,
+      "nss": 84.62
+    },
+    {
+      "year_month": "2021-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 73,
+      "positive_count": 49,
+      "negative_count": 18,
+      "negative_rate_pct": 24.66,
+      "nss": 42.47
+    },
+    {
+      "year_month": "2021-04",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2021-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 23,
+      "positive_count": 17,
+      "negative_count": 5,
+      "negative_rate_pct": 21.74,
+      "nss": 52.17
+    },
+    {
+      "year_month": "2021-04",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 15,
+      "positive_count": 10,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2021-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 13,
+      "positive_count": 10,
+      "negative_count": 3,
+      "negative_rate_pct": 23.08,
+      "nss": 53.85
+    },
+    {
+      "year_month": "2021-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 18,
+      "positive_count": 13,
+      "negative_count": 3,
+      "negative_rate_pct": 16.67,
+      "nss": 55.56
+    },
+    {
+      "year_month": "2021-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 60,
+      "positive_count": 40,
+      "negative_count": 13,
+      "negative_rate_pct": 21.67,
+      "nss": 45.0
+    },
+    {
+      "year_month": "2021-05",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 6,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 33.33,
+      "nss": -16.67
+    },
+    {
+      "year_month": "2021-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 23,
+      "positive_count": 20,
+      "negative_count": 3,
+      "negative_rate_pct": 13.04,
+      "nss": 73.91
+    },
+    {
+      "year_month": "2021-05",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 9,
+      "positive_count": 6,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 55.56
+    },
+    {
+      "year_month": "2021-05",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 14,
+      "positive_count": 11,
+      "negative_count": 3,
+      "negative_rate_pct": 21.43,
+      "nss": 57.14
+    },
+    {
+      "year_month": "2021-05",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 22,
+      "positive_count": 18,
+      "negative_count": 4,
+      "negative_rate_pct": 18.18,
+      "nss": 63.64
+    },
+    {
+      "year_month": "2021-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 75,
+      "positive_count": 50,
+      "negative_count": 19,
+      "negative_rate_pct": 25.33,
+      "nss": 41.33
+    },
+    {
+      "year_month": "2021-06",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 9,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 11.11
+    },
+    {
+      "year_month": "2021-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 36,
+      "positive_count": 30,
+      "negative_count": 6,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2021-06",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 13,
+      "positive_count": 7,
+      "negative_count": 1,
+      "negative_rate_pct": 7.69,
+      "nss": 46.15
+    },
+    {
+      "year_month": "2021-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 18,
+      "positive_count": 10,
+      "negative_count": 8,
+      "negative_rate_pct": 44.44,
+      "nss": 11.11
+    },
+    {
+      "year_month": "2021-06",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 22,
+      "positive_count": 18,
+      "negative_count": 4,
+      "negative_rate_pct": 18.18,
+      "nss": 63.64
+    },
+    {
+      "year_month": "2021-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 98,
+      "positive_count": 73,
+      "negative_count": 20,
+      "negative_rate_pct": 20.41,
+      "nss": 54.08
+    },
+    {
+      "year_month": "2021-07",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 8,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 12.5
+    },
+    {
+      "year_month": "2021-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 36,
+      "positive_count": 29,
+      "negative_count": 7,
+      "negative_rate_pct": 19.44,
+      "nss": 61.11
+    },
+    {
+      "year_month": "2021-07",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 22,
+      "positive_count": 11,
+      "negative_count": 6,
+      "negative_rate_pct": 27.27,
+      "nss": 22.73
+    },
+    {
+      "year_month": "2021-07",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 17,
+      "positive_count": 12,
+      "negative_count": 5,
+      "negative_rate_pct": 29.41,
+      "nss": 41.18
+    },
+    {
+      "year_month": "2021-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 29,
+      "positive_count": 25,
+      "negative_count": 1,
+      "negative_rate_pct": 3.45,
+      "nss": 82.76
+    },
+    {
+      "year_month": "2021-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 102,
+      "positive_count": 70,
+      "negative_count": 26,
+      "negative_rate_pct": 25.49,
+      "nss": 43.14
+    },
+    {
+      "year_month": "2021-08",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 10,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 10.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2021-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 47,
+      "positive_count": 32,
+      "negative_count": 13,
+      "negative_rate_pct": 27.66,
+      "nss": 40.43
+    },
+    {
+      "year_month": "2021-08",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 14,
+      "positive_count": 5,
+      "negative_count": 3,
+      "negative_rate_pct": 21.43,
+      "nss": 14.29
+    },
+    {
+      "year_month": "2021-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 19,
+      "positive_count": 15,
+      "negative_count": 4,
+      "negative_rate_pct": 21.05,
+      "nss": 57.89
+    },
+    {
+      "year_month": "2021-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 20,
+      "positive_count": 19,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 95.0
+    },
+    {
+      "year_month": "2021-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 92,
+      "positive_count": 65,
+      "negative_count": 18,
+      "negative_rate_pct": 19.57,
+      "nss": 51.09
+    },
+    {
+      "year_month": "2021-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 11,
+      "positive_count": 6,
+      "negative_count": 3,
+      "negative_rate_pct": 27.27,
+      "nss": 27.27
+    },
+    {
+      "year_month": "2021-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 42,
+      "positive_count": 27,
+      "negative_count": 14,
+      "negative_rate_pct": 33.33,
+      "nss": 30.95
+    },
+    {
+      "year_month": "2021-09",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 8,
+      "positive_count": 4,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 37.5
+    },
+    {
+      "year_month": "2021-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 9,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2021-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 19,
+      "positive_count": 15,
+      "negative_count": 1,
+      "negative_rate_pct": 5.26,
+      "nss": 73.68
+    },
+    {
+      "year_month": "2021-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 76,
+      "positive_count": 57,
+      "negative_count": 14,
+      "negative_rate_pct": 18.42,
+      "nss": 56.58
+    },
+    {
+      "year_month": "2021-10",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 7,
+      "positive_count": 6,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 85.71
+    },
+    {
+      "year_month": "2021-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 61,
+      "positive_count": 47,
+      "negative_count": 13,
+      "negative_rate_pct": 21.31,
+      "nss": 55.74
+    },
+    {
+      "year_month": "2021-10",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 14,
+      "positive_count": 10,
+      "negative_count": 1,
+      "negative_rate_pct": 7.14,
+      "nss": 64.29
+    },
+    {
+      "year_month": "2021-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 22,
+      "positive_count": 17,
+      "negative_count": 5,
+      "negative_rate_pct": 22.73,
+      "nss": 54.55
+    },
+    {
+      "year_month": "2021-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 31,
+      "positive_count": 29,
+      "negative_count": 1,
+      "negative_rate_pct": 3.23,
+      "nss": 90.32
+    },
+    {
+      "year_month": "2021-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 140,
+      "positive_count": 111,
+      "negative_count": 22,
+      "negative_rate_pct": 15.71,
+      "nss": 63.57
+    },
+    {
+      "year_month": "2021-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 11,
+      "positive_count": 4,
+      "negative_count": 4,
+      "negative_rate_pct": 36.36,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2021-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 48,
+      "positive_count": 34,
+      "negative_count": 14,
+      "negative_rate_pct": 29.17,
+      "nss": 41.67
+    },
+    {
+      "year_month": "2021-11",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 8,
+      "positive_count": 2,
+      "negative_count": 4,
+      "negative_rate_pct": 50.0,
+      "nss": -25.0
+    },
+    {
+      "year_month": "2021-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 26,
+      "positive_count": 21,
+      "negative_count": 4,
+      "negative_rate_pct": 15.38,
+      "nss": 65.38
+    },
+    {
+      "year_month": "2021-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 30,
+      "positive_count": 28,
+      "negative_count": 2,
+      "negative_rate_pct": 6.67,
+      "nss": 86.67
+    },
+    {
+      "year_month": "2021-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 136,
+      "positive_count": 96,
+      "negative_count": 33,
+      "negative_rate_pct": 24.26,
+      "nss": 46.32
+    },
+    {
+      "year_month": "2021-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 5,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": -20.0
+    },
+    {
+      "year_month": "2021-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 47,
+      "positive_count": 44,
+      "negative_count": 2,
+      "negative_rate_pct": 4.26,
+      "nss": 89.36
+    },
+    {
+      "year_month": "2021-12",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 9,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 22.22,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2021-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 31,
+      "positive_count": 23,
+      "negative_count": 7,
+      "negative_rate_pct": 22.58,
+      "nss": 51.61
+    },
+    {
+      "year_month": "2021-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 32,
+      "positive_count": 31,
+      "negative_count": 1,
+      "negative_rate_pct": 3.12,
+      "nss": 93.75
+    },
+    {
+      "year_month": "2021-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 112,
+      "positive_count": 82,
+      "negative_count": 25,
+      "negative_rate_pct": 22.32,
+      "nss": 50.89
+    },
+    {
+      "year_month": "2022-01",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 11,
+      "positive_count": 4,
+      "negative_count": 2,
+      "negative_rate_pct": 18.18,
+      "nss": 18.18
+    },
+    {
+      "year_month": "2022-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 39,
+      "positive_count": 34,
+      "negative_count": 5,
+      "negative_rate_pct": 12.82,
+      "nss": 74.36
+    },
+    {
+      "year_month": "2022-01",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 12,
+      "positive_count": 7,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 58.33
+    },
+    {
+      "year_month": "2022-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 17,
+      "positive_count": 11,
+      "negative_count": 6,
+      "negative_rate_pct": 35.29,
+      "nss": 29.41
+    },
+    {
+      "year_month": "2022-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 22,
+      "positive_count": 21,
+      "negative_count": 1,
+      "negative_rate_pct": 4.55,
+      "nss": 90.91
+    },
+    {
+      "year_month": "2022-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 96,
+      "positive_count": 77,
+      "negative_count": 18,
+      "negative_rate_pct": 18.75,
+      "nss": 61.46
+    },
+    {
+      "year_month": "2022-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 5,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 20.0,
+      "nss": -20.0
+    },
+    {
+      "year_month": "2022-02",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 38,
+      "positive_count": 33,
+      "negative_count": 5,
+      "negative_rate_pct": 13.16,
+      "nss": 73.68
+    },
+    {
+      "year_month": "2022-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 11,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 9.09,
+      "nss": 36.36
+    },
+    {
+      "year_month": "2022-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 11,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 83.33
+    },
+    {
+      "year_month": "2022-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 23,
+      "positive_count": 21,
+      "negative_count": 1,
+      "negative_rate_pct": 4.35,
+      "nss": 86.96
+    },
+    {
+      "year_month": "2022-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 88,
+      "positive_count": 71,
+      "negative_count": 15,
+      "negative_rate_pct": 17.05,
+      "nss": 63.64
+    },
+    {
+      "year_month": "2022-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 10,
+      "positive_count": 4,
+      "negative_count": 2,
+      "negative_rate_pct": 20.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2022-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 52,
+      "positive_count": 43,
+      "negative_count": 7,
+      "negative_rate_pct": 13.46,
+      "nss": 69.23
+    },
+    {
+      "year_month": "2022-03",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 15,
+      "positive_count": 9,
+      "negative_count": 1,
+      "negative_rate_pct": 6.67,
+      "nss": 53.33
+    },
+    {
+      "year_month": "2022-03",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 17,
+      "positive_count": 14,
+      "negative_count": 3,
+      "negative_rate_pct": 17.65,
+      "nss": 64.71
+    },
+    {
+      "year_month": "2022-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 32,
+      "positive_count": 24,
+      "negative_count": 3,
+      "negative_rate_pct": 9.38,
+      "nss": 65.62
+    },
+    {
+      "year_month": "2022-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 120,
+      "positive_count": 93,
+      "negative_count": 16,
+      "negative_rate_pct": 13.33,
+      "nss": 64.17
+    },
+    {
+      "year_month": "2022-04",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 3,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 66.67,
+      "nss": -66.67
+    },
+    {
+      "year_month": "2022-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 34,
+      "positive_count": 33,
+      "negative_count": 1,
+      "negative_rate_pct": 2.94,
+      "nss": 94.12
+    },
+    {
+      "year_month": "2022-04",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 17,
+      "positive_count": 10,
+      "negative_count": 3,
+      "negative_rate_pct": 17.65,
+      "nss": 41.18
+    },
+    {
+      "year_month": "2022-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 11,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 83.33
+    },
+    {
+      "year_month": "2022-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 32,
+      "positive_count": 26,
+      "negative_count": 5,
+      "negative_rate_pct": 15.62,
+      "nss": 65.62
+    },
+    {
+      "year_month": "2022-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 98,
+      "positive_count": 76,
+      "negative_count": 18,
+      "negative_rate_pct": 18.37,
+      "nss": 59.18
+    },
+    {
+      "year_month": "2022-05",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 11,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 18.18,
+      "nss": 9.09
+    },
+    {
+      "year_month": "2022-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 45,
+      "positive_count": 41,
+      "negative_count": 4,
+      "negative_rate_pct": 8.89,
+      "nss": 82.22
+    },
+    {
+      "year_month": "2022-05",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 23,
+      "positive_count": 14,
+      "negative_count": 3,
+      "negative_rate_pct": 13.04,
+      "nss": 47.83
+    },
+    {
+      "year_month": "2022-05",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 12,
+      "positive_count": 9,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2022-05",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 27,
+      "positive_count": 26,
+      "negative_count": 1,
+      "negative_rate_pct": 3.7,
+      "nss": 92.59
+    },
+    {
+      "year_month": "2022-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 117,
+      "positive_count": 93,
+      "negative_count": 18,
+      "negative_rate_pct": 15.38,
+      "nss": 64.1
+    },
+    {
+      "year_month": "2022-06",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 7,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 14.29
+    },
+    {
+      "year_month": "2022-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 31,
+      "positive_count": 30,
+      "negative_count": 1,
+      "negative_rate_pct": 3.23,
+      "nss": 93.55
+    },
+    {
+      "year_month": "2022-06",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 12,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 58.33
+    },
+    {
+      "year_month": "2022-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 19,
+      "positive_count": 16,
+      "negative_count": 3,
+      "negative_rate_pct": 15.79,
+      "nss": 68.42
+    },
+    {
+      "year_month": "2022-06",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 23,
+      "positive_count": 20,
+      "negative_count": 1,
+      "negative_rate_pct": 4.35,
+      "nss": 82.61
+    },
+    {
+      "year_month": "2022-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 96,
+      "positive_count": 78,
+      "negative_count": 13,
+      "negative_rate_pct": 13.54,
+      "nss": 67.71
+    },
+    {
+      "year_month": "2022-07",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 6,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2022-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 36,
+      "positive_count": 36,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2022-07",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 21,
+      "positive_count": 10,
+      "negative_count": 3,
+      "negative_rate_pct": 14.29,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2022-07",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 20,
+      "positive_count": 17,
+      "negative_count": 3,
+      "negative_rate_pct": 15.0,
+      "nss": 70.0
+    },
+    {
+      "year_month": "2022-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 30,
+      "positive_count": 26,
+      "negative_count": 3,
+      "negative_rate_pct": 10.0,
+      "nss": 76.67
+    },
+    {
+      "year_month": "2022-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 104,
+      "positive_count": 81,
+      "negative_count": 17,
+      "negative_rate_pct": 16.35,
+      "nss": 61.54
+    },
+    {
+      "year_month": "2022-08",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 8,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2022-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 45,
+      "positive_count": 43,
+      "negative_count": 2,
+      "negative_rate_pct": 4.44,
+      "nss": 91.11
+    },
+    {
+      "year_month": "2022-08",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 7,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 14.29,
+      "nss": 57.14
+    },
+    {
+      "year_month": "2022-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 29,
+      "positive_count": 24,
+      "negative_count": 5,
+      "negative_rate_pct": 17.24,
+      "nss": 65.52
+    },
+    {
+      "year_month": "2022-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 31,
+      "positive_count": 29,
+      "negative_count": 1,
+      "negative_rate_pct": 3.23,
+      "nss": 90.32
+    },
+    {
+      "year_month": "2022-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 107,
+      "positive_count": 89,
+      "negative_count": 15,
+      "negative_rate_pct": 14.02,
+      "nss": 69.16
+    },
+    {
+      "year_month": "2022-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 8,
+      "positive_count": 4,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 37.5
+    },
+    {
+      "year_month": "2022-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 16,
+      "positive_count": 14,
+      "negative_count": 2,
+      "negative_rate_pct": 12.5,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2022-09",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 9,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 44.44
+    },
+    {
+      "year_month": "2022-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 11,
+      "positive_count": 8,
+      "negative_count": 2,
+      "negative_rate_pct": 18.18,
+      "nss": 54.55
+    },
+    {
+      "year_month": "2022-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 13,
+      "positive_count": 12,
+      "negative_count": 1,
+      "negative_rate_pct": 7.69,
+      "nss": 84.62
+    },
+    {
+      "year_month": "2022-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 58,
+      "positive_count": 47,
+      "negative_count": 11,
+      "negative_rate_pct": 18.97,
+      "nss": 62.07
+    },
+    {
+      "year_month": "2022-10",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 6,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 33.33,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2022-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 21,
+      "positive_count": 20,
+      "negative_count": 1,
+      "negative_rate_pct": 4.76,
+      "nss": 90.48
+    },
+    {
+      "year_month": "2022-10",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 13,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 7.69,
+      "nss": 53.85
+    },
+    {
+      "year_month": "2022-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 13,
+      "positive_count": 11,
+      "negative_count": 2,
+      "negative_rate_pct": 15.38,
+      "nss": 69.23
+    },
+    {
+      "year_month": "2022-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 26,
+      "positive_count": 25,
+      "negative_count": 1,
+      "negative_rate_pct": 3.85,
+      "nss": 92.31
+    },
+    {
+      "year_month": "2022-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 96,
+      "positive_count": 82,
+      "negative_count": 13,
+      "negative_rate_pct": 13.54,
+      "nss": 71.88
+    },
+    {
+      "year_month": "2022-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2022-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 12,
+      "positive_count": 11,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 83.33
+    },
+    {
+      "year_month": "2022-11",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 14,
+      "positive_count": 7,
+      "negative_count": 1,
+      "negative_rate_pct": 7.14,
+      "nss": 42.86
+    },
+    {
+      "year_month": "2022-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 9,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 77.78
+    },
+    {
+      "year_month": "2022-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 13,
+      "positive_count": 11,
+      "negative_count": 2,
+      "negative_rate_pct": 15.38,
+      "nss": 69.23
+    },
+    {
+      "year_month": "2022-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 64,
+      "positive_count": 51,
+      "negative_count": 11,
+      "negative_rate_pct": 17.19,
+      "nss": 62.5
+    },
+    {
+      "year_month": "2022-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 7,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 28.57,
+      "nss": 14.29
+    },
+    {
+      "year_month": "2022-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 8,
+      "positive_count": 8,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2022-12",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 14,
+      "positive_count": 8,
+      "negative_count": 3,
+      "negative_rate_pct": 21.43,
+      "nss": 35.71
+    },
+    {
+      "year_month": "2022-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 9,
+      "positive_count": 6,
+      "negative_count": 3,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2022-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 12,
+      "positive_count": 11,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 91.67
+    },
+    {
+      "year_month": "2022-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 56,
+      "positive_count": 44,
+      "negative_count": 10,
+      "negative_rate_pct": 17.86,
+      "nss": 60.71
+    },
+    {
+      "year_month": "2023-01",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": -25.0
+    },
+    {
+      "year_month": "2023-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 12,
+      "positive_count": 9,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2023-01",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2023-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 4,
+      "negative_count": 1,
+      "negative_rate_pct": 20.0,
+      "nss": 60.0
+    },
+    {
+      "year_month": "2023-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 10,
+      "positive_count": 9,
+      "negative_count": 1,
+      "negative_rate_pct": 10.0,
+      "nss": 80.0
+    },
+    {
+      "year_month": "2023-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 38,
+      "positive_count": 30,
+      "negative_count": 6,
+      "negative_rate_pct": 15.79,
+      "nss": 63.16
+    },
+    {
+      "year_month": "2023-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2023-02",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 10,
+      "positive_count": 8,
+      "negative_count": 2,
+      "negative_rate_pct": 20.0,
+      "nss": 60.0
+    },
+    {
+      "year_month": "2023-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 7,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 14.29,
+      "nss": 57.14
+    },
+    {
+      "year_month": "2023-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 7,
+      "positive_count": 6,
+      "negative_count": 1,
+      "negative_rate_pct": 14.29,
+      "nss": 71.43
+    },
+    {
+      "year_month": "2023-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 6,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 45,
+      "positive_count": 35,
+      "negative_count": 9,
+      "negative_rate_pct": 20.0,
+      "nss": 57.78
+    },
+    {
+      "year_month": "2023-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 5,
+      "positive_count": 2,
+      "negative_count": 3,
+      "negative_rate_pct": 60.0,
+      "nss": -20.0
+    },
+    {
+      "year_month": "2023-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 16,
+      "positive_count": 12,
+      "negative_count": 4,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2023-03",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 12,
+      "positive_count": 7,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2023-03",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2023-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 11,
+      "positive_count": 9,
+      "negative_count": 2,
+      "negative_rate_pct": 18.18,
+      "nss": 63.64
+    },
+    {
+      "year_month": "2023-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 61,
+      "positive_count": 47,
+      "negative_count": 14,
+      "negative_rate_pct": 22.95,
+      "nss": 54.1
+    },
+    {
+      "year_month": "2023-04",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 6,
+      "positive_count": 2,
+      "negative_count": 3,
+      "negative_rate_pct": 50.0,
+      "nss": -16.67
+    },
+    {
+      "year_month": "2023-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 10,
+      "positive_count": 10,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-04",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 8,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2023-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 6,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 41,
+      "positive_count": 30,
+      "negative_count": 9,
+      "negative_rate_pct": 21.95,
+      "nss": 51.22
+    },
+    {
+      "year_month": "2023-05",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2023-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 12,
+      "positive_count": 10,
+      "negative_count": 1,
+      "negative_rate_pct": 8.33,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2023-05",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2023-05",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2023-05",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 10,
+      "positive_count": 10,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 40,
+      "positive_count": 33,
+      "negative_count": 5,
+      "negative_rate_pct": 12.5,
+      "nss": 70.0
+    },
+    {
+      "year_month": "2023-06",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2023-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 7,
+      "positive_count": 5,
+      "negative_count": 2,
+      "negative_rate_pct": 28.57,
+      "nss": 42.86
+    },
+    {
+      "year_month": "2023-06",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2023-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-06",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 83.33
+    },
+    {
+      "year_month": "2023-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 39,
+      "positive_count": 29,
+      "negative_count": 9,
+      "negative_rate_pct": 23.08,
+      "nss": 51.28
+    },
+    {
+      "year_month": "2023-07",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 4,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": -25.0
+    },
+    {
+      "year_month": "2023-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 9,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 77.78
+    },
+    {
+      "year_month": "2023-07",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2023-07",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 6,
+      "positive_count": 4,
+      "negative_count": 2,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2023-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2023-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 28,
+      "positive_count": 19,
+      "negative_count": 9,
+      "negative_rate_pct": 32.14,
+      "nss": 35.71
+    },
+    {
+      "year_month": "2023-08",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2023-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 13,
+      "positive_count": 12,
+      "negative_count": 1,
+      "negative_rate_pct": 7.69,
+      "nss": 84.62
+    },
+    {
+      "year_month": "2023-08",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2023-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2023-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 28,
+      "positive_count": 23,
+      "negative_count": 4,
+      "negative_rate_pct": 14.29,
+      "nss": 67.86
+    },
+    {
+      "year_month": "2023-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 8,
+      "positive_count": 7,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2023-09",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2023-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2023-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2023-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 30,
+      "positive_count": 28,
+      "negative_count": 1,
+      "negative_rate_pct": 3.33,
+      "nss": 90.0
+    },
+    {
+      "year_month": "2023-10",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2023-10",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 4,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": -50.0
+    },
+    {
+      "year_month": "2023-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2023-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 7,
+      "positive_count": 5,
+      "negative_count": 2,
+      "negative_rate_pct": 28.57,
+      "nss": 42.86
+    },
+    {
+      "year_month": "2023-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 28,
+      "positive_count": 23,
+      "negative_count": 4,
+      "negative_rate_pct": 14.29,
+      "nss": 67.86
+    },
+    {
+      "year_month": "2023-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 2,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2023-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 9,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 77.78
+    },
+    {
+      "year_month": "2023-11",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2023-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 9,
+      "positive_count": 8,
+      "negative_count": 1,
+      "negative_rate_pct": 11.11,
+      "nss": 77.78
+    },
+    {
+      "year_month": "2023-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 24,
+      "positive_count": 18,
+      "negative_count": 4,
+      "negative_rate_pct": 16.67,
+      "nss": 58.33
+    },
+    {
+      "year_month": "2023-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 5,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-12",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2023-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2023-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2023-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 15,
+      "positive_count": 11,
+      "negative_count": 3,
+      "negative_rate_pct": 20.0,
+      "nss": 53.33
+    },
+    {
+      "year_month": "2024-01",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2024-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2024-01",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 7,
+      "positive_count": 4,
+      "negative_count": 1,
+      "negative_rate_pct": 14.29,
+      "nss": 42.86
+    },
+    {
+      "year_month": "2024-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2024-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 22,
+      "positive_count": 15,
+      "negative_count": 7,
+      "negative_rate_pct": 31.82,
+      "nss": 36.36
+    },
+    {
+      "year_month": "2024-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-02",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 5,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2024-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 8,
+      "positive_count": 7,
+      "negative_count": 1,
+      "negative_rate_pct": 12.5,
+      "nss": 75.0
+    },
+    {
+      "year_month": "2024-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2024-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-03",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 4,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 25.0
+    },
+    {
+      "year_month": "2024-03",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-03",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 6,
+      "positive_count": 2,
+      "negative_count": 4,
+      "negative_rate_pct": 66.67,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2024-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 18,
+      "positive_count": 10,
+      "negative_count": 8,
+      "negative_rate_pct": 44.44,
+      "nss": 11.11
+    },
+    {
+      "year_month": "2024-04",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-04",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-04",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "negative_rate_pct": 16.67,
+      "nss": 66.67
+    },
+    {
+      "year_month": "2024-05",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-05",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-05",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-05",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 11,
+      "positive_count": 9,
+      "negative_count": 1,
+      "negative_rate_pct": 9.09,
+      "nss": 72.73
+    },
+    {
+      "year_month": "2024-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2024-07",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-07",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-07",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 5,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": -20.0
+    },
+    {
+      "year_month": "2024-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 11,
+      "positive_count": 10,
+      "negative_count": 1,
+      "negative_rate_pct": 9.09,
+      "nss": 81.82
+    },
+    {
+      "year_month": "2024-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 6,
+      "positive_count": 6,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-08",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-08",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 16,
+      "positive_count": 14,
+      "negative_count": 1,
+      "negative_rate_pct": 6.25,
+      "nss": 81.25
+    },
+    {
+      "year_month": "2024-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2024-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 13,
+      "positive_count": 9,
+      "negative_count": 3,
+      "negative_rate_pct": 23.08,
+      "nss": 46.15
+    },
+    {
+      "year_month": "2024-10",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-10",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-10",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 11,
+      "positive_count": 10,
+      "negative_count": 1,
+      "negative_rate_pct": 9.09,
+      "nss": 81.82
+    },
+    {
+      "year_month": "2024-11",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2024-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2024-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 5,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 14,
+      "positive_count": 13,
+      "negative_count": 1,
+      "negative_rate_pct": 7.14,
+      "nss": 85.71
+    },
+    {
+      "year_month": "2024-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-12",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2024-12",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2024-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 12,
+      "positive_count": 9,
+      "negative_count": 3,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2025-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-02",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-02",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2025-02",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-02",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 5,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-03",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2025-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2025-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 66.67,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2025-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-04",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2025-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2025-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-06",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-06",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2025-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-07",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-09",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2025-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2025-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 1,
+      "negative_count": 1,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2025-11",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-11",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 4,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-12",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2025-12",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-12",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2025-12",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 2,
+      "negative_rate_pct": 66.67,
+      "nss": -33.33
+    },
+    {
+      "year_month": "2026-01",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-01",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-01",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-01",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 9,
+      "positive_count": 7,
+      "negative_count": 2,
+      "negative_rate_pct": 22.22,
+      "nss": 55.56
+    },
+    {
+      "year_month": "2026-02",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2026-02",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-03",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-03",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-03",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    },
+    {
+      "year_month": "2026-04",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2026-04",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-04",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 5,
+      "positive_count": 4,
+      "negative_count": 1,
+      "negative_rate_pct": 20.0,
+      "nss": 60.0
+    },
+    {
+      "year_month": "2026-05",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-05",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2026-05",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2026-06",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2026-06",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-06",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-07",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 3,
+      "positive_count": 3,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-07",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 5,
+      "positive_count": 3,
+      "negative_count": 2,
+      "negative_rate_pct": 40.0,
+      "nss": 20.0
+    },
+    {
+      "year_month": "2026-08",
+      "is_complete_month": true,
+      "aspect_key": "Customer_Service",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-08",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-08",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-08",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 2,
+      "negative_count": 2,
+      "negative_rate_pct": 50.0,
+      "nss": 0.0
+    },
+    {
+      "year_month": "2026-09",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 3,
+      "positive_count": 2,
+      "negative_count": 1,
+      "negative_rate_pct": 33.33,
+      "nss": 33.33
+    },
+    {
+      "year_month": "2026-09",
+      "is_complete_month": true,
+      "aspect_key": "Packaging",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-09",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-09",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 6,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-10",
+      "is_complete_month": true,
+      "aspect_key": "Other",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-10",
+      "is_complete_month": true,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-10",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 6,
+      "positive_count": 5,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 83.33
+    },
+    {
+      "year_month": "2026-11",
+      "is_complete_month": true,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-11",
+      "is_complete_month": true,
+      "aspect_key": "Product_Quality",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-12",
+      "is_complete_month": false,
+      "aspect_key": "Delivery_Shipping",
+      "mention_count": 1,
+      "positive_count": 1,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-12",
+      "is_complete_month": false,
+      "aspect_key": "Packaging",
+      "mention_count": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "negative_rate_pct": 0.0,
+      "nss": 100.0
+    },
+    {
+      "year_month": "2026-12",
+      "is_complete_month": false,
+      "aspect_key": "Price_Value",
+      "mention_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "negative_rate_pct": 100.0,
+      "nss": -100.0
+    },
+    {
+      "year_month": "2026-12",
+      "is_complete_month": false,
+      "aspect_key": "Product_Quality",
+      "mention_count": 4,
+      "positive_count": 3,
+      "negative_count": 1,
+      "negative_rate_pct": 25.0,
+      "nss": 50.0
+    }
+  ],
+  "model_validation": {
+    "selected_model": "hybrid_rule_tfidf",
+    "macro_f1_gate": 0.8,
+    "gate_passed": true,
+    "sentiment_macro_f1": 0.8473,
+    "sentiment_accuracy": 0.8684,
+    "aspect_macro_f1": 0.8197
+  }
+}

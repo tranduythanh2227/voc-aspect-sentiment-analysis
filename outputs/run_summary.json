@@ -1,0 +1,68 @@
+{
+  "project": "voc-aspect-sentiment-analysis",
+  "run_timestamp": "2026-12-29T23:26:55.555721+00:00",
+  "objective": "Identify aspect-level pain points, star rating impact, and hidden complaints across Vietnamese e-commerce electronics accessory reviews on Tiki.",
+  "data_sources": [
+    {
+      "name": "Tiki Public Reviews API v2 (immutable JSON snapshots)",
+      "format": "json",
+      "path": "data/raw"
+    },
+    {
+      "name": "Curated 20-SKU Product Catalog",
+      "format": "csv",
+      "path": "data/external/product_catalog.csv"
+    },
+    {
+      "name": "Hand-Annotated Ground Truth Sample (180 reviews)",
+      "format": "csv",
+      "path": "data/external/ground_truth_sample.csv"
+    }
+  ],
+  "row_counts": {
+    "raw": 9151,
+    "clean": 4262,
+    "dropped": 4889
+  },
+  "cleaning_audit": {
+    "missing_handled": 4857,
+    "duplicates_removed": 0,
+    "invalid_types_fixed": 0,
+    "categories_normalized": 2040
+  },
+  "key_metrics": {
+    "sku_count": 20,
+    "brand_count": 9,
+    "valid_review_rate_pct": 46.57,
+    "total_aspect_mentions": 7014,
+    "avg_rating": 4.41,
+    "negative_review_rate_pct": 24.96,
+    "hidden_complaint_count": 568,
+    "top_pain_point_aspect": "Product_Quality",
+    "worst_rating_gap_aspect": "Customer_Service",
+    "worst_rating_gap": -2.32,
+    "sentiment_macro_f1": 0.8473,
+    "aspect_macro_f1": 0.8197,
+    "macro_f1_gate_passed": true
+  },
+  "artifacts": {
+    "figures": [
+      "images/01_dq_spam_waterfall.png",
+      "images/02_pain_point_matrix.png",
+      "images/03_rating_gap_impact.png",
+      "images/04_monthly_negative_trend.png",
+      "images/05_brand_aspect_nss_heatmap.png"
+    ],
+    "tables": [
+      "data/processed/fact_reviews.csv",
+      "data/processed/fact_review_aspects.csv",
+      "outputs/summary.json",
+      "outputs/validation_report.json"
+    ]
+  },
+  "reproducibility": {
+    "seed": 42,
+    "python_version": "3.13.16",
+    "runtime_sec": 2.133
+  }
+}
