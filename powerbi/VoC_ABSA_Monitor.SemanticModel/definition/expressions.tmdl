@@ -1,0 +1,13 @@
+expression Server = "localhost:5432" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 9614364f-ecec-53cf-9f06-8fc86111d644
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression Database = "voc_absa" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 7afad5bc-5d3c-5bfa-8715-baae0fffaa81
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

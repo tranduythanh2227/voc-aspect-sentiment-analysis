@@ -1,0 +1,87 @@
+table vw_fact_review_aspects
+	lineageTag: 9b6e2ac9-5424-52e1-8937-5b8edbd18725
+
+	column review_id
+		dataType: string
+		lineageTag: 79439867-9032-58de-92ba-7706ac273dcb
+		summarizeBy: none
+		sourceColumn: review_id
+
+	column product_id
+		dataType: string
+		lineageTag: ab3f4628-0927-5017-a5f5-fec4d42889b2
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column review_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 80479b46-5513-56a2-9632-2d42ab31bb86
+		summarizeBy: none
+		sourceColumn: review_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column aspect_key
+		dataType: string
+		lineageTag: b8d418c8-5f1e-5ad5-b158-6d068738d72c
+		summarizeBy: none
+		sourceColumn: aspect_key
+
+	column sentiment_label
+		dataType: string
+		lineageTag: e806c146-9f47-5bf0-bc5e-7777ea0f7e89
+		summarizeBy: none
+		sourceColumn: sentiment_label
+
+	column confidence_score
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 8df461d6-9761-5b95-8a90-b39f54e4fe6b
+		summarizeBy: none
+		sourceColumn: confidence_score
+
+	column is_positive
+		dataType: int64
+		formatString: 0
+		lineageTag: d4e03641-7408-559e-a4b9-3237a94ff1f7
+		summarizeBy: sum
+		sourceColumn: is_positive
+
+	column is_neutral
+		dataType: int64
+		formatString: 0
+		lineageTag: 818d06ec-cd2b-5406-8f17-2b497d42a722
+		summarizeBy: sum
+		sourceColumn: is_neutral
+
+	column is_negative
+		dataType: int64
+		formatString: 0
+		lineageTag: 09b813fc-d5d0-5d60-9cf1-1b284f880011
+		summarizeBy: sum
+		sourceColumn: is_negative
+
+	partition vw_fact_review_aspects = m
+		mode: import
+		source =
+				let
+					Source = PostgreSQL.Database(Server, Database),
+					Data = Source{[Schema="public", Item="vw_fact_review_aspects"]}[Data],
+					ChangedType = Table.TransformColumnTypes(Data, {
+						{"review_id", type text},
+						{"product_id", type text},
+						{"review_date", type date},
+						{"aspect_key", type text},
+						{"sentiment_label", type text},
+						{"confidence_score", type number},
+						{"is_positive", Int64.Type},
+						{"is_neutral", Int64.Type},
+						{"is_negative", Int64.Type}
+					})
+				in
+					ChangedType
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

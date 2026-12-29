@@ -1,0 +1,19 @@
+relationship 7ba9955b-471d-5ec3-a189-68a2a2be57e9
+	fromColumn: fact_reviews.product_id
+	toColumn: dim_products.product_id
+
+relationship 7b747714-0f2c-5798-8e1a-6de733a65c4a
+	fromColumn: fact_reviews.review_date
+	toColumn: dim_date.Date
+
+relationship 1bba657f-2938-5a35-9e58-c6936a197f2d
+	fromColumn: vw_fact_review_aspects.product_id
+	toColumn: dim_products.product_id
+
+relationship a69db401-f1a2-5410-9435-d3d62645a037
+	fromColumn: vw_fact_review_aspects.review_date
+	toColumn: dim_date.Date
+
+relationship 115802bc-9eda-5035-8a73-8b431a716df4
+	fromColumn: vw_fact_review_aspects.aspect_key
+	toColumn: dim_aspects.aspect_key

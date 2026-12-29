@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "VoC_ABSA_Monitor"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f8b85bff-e579-5e7a-a36d-153c8218cd39"
+  }
+}

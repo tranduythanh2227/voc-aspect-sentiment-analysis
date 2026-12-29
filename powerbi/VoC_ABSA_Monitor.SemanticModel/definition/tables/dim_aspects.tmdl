@@ -1,0 +1,56 @@
+table dim_aspects
+	lineageTag: e6ed6774-52f3-59eb-bf5b-3b08055b174d
+
+	column aspect_key
+		dataType: string
+		isKey
+		lineageTag: bc7e6663-ed0b-5189-963a-3ea38c2cb348
+		summarizeBy: none
+		sourceColumn: aspect_key
+
+	column aspect_label
+		dataType: string
+		lineageTag: 1b13ebcb-53d1-5c74-bba0-150910b84e61
+		summarizeBy: none
+		sourceColumn: aspect_label
+		sortByColumn: sort_order
+
+	column owner_team
+		dataType: string
+		lineageTag: e277d497-631e-5abf-924a-2ae55ee89edf
+		summarizeBy: none
+		sourceColumn: owner_team
+
+	column description
+		dataType: string
+		lineageTag: dc76e88c-fff5-5654-9a77-9f9c14b1d172
+		summarizeBy: none
+		sourceColumn: description
+
+	column sort_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c86e7e9d-3f8a-553b-8c28-37123569fe35
+		summarizeBy: none
+		sourceColumn: sort_order
+
+	partition dim_aspects = m
+		mode: import
+		source =
+				let
+					Source = PostgreSQL.Database(Server, Database),
+					Data = Source{[Schema="public", Item="dim_aspects"]}[Data],
+					ChangedType = Table.TransformColumnTypes(Data, {
+						{"aspect_key", type text},
+						{"aspect_label", type text},
+						{"owner_team", type text},
+						{"description", type text},
+						{"sort_order", Int64.Type}
+					})
+				in
+					ChangedType
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

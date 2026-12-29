@@ -1,0 +1,102 @@
+table fact_reviews
+	lineageTag: b8305ca3-ac62-513e-b57d-0a8fdc690e96
+
+	column review_id
+		dataType: string
+		isKey
+		lineageTag: bc2e3269-855f-5726-9249-ae2803e107b0
+		summarizeBy: none
+		sourceColumn: review_id
+
+	column product_id
+		dataType: string
+		lineageTag: e19094c4-3227-50ef-8e77-fe0f10798fca
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column rating
+		dataType: int64
+		formatString: 0
+		lineageTag: c76f972b-fcbf-5850-8ac0-c68831f2c55c
+		summarizeBy: none
+		sourceColumn: rating
+
+	column title
+		dataType: string
+		lineageTag: 25a78b24-4714-5a21-9d5d-3996df5a6a9b
+		summarizeBy: none
+		sourceColumn: title
+
+	column content
+		dataType: string
+		lineageTag: 3566bd63-0517-5478-bd42-8ea7befed80e
+		summarizeBy: none
+		sourceColumn: content
+
+	column content_clean
+		dataType: string
+		lineageTag: f171fe26-ea91-5273-86a8-42f02de37480
+		summarizeBy: none
+		sourceColumn: content_clean
+
+	column char_len
+		dataType: int64
+		formatString: #,0
+		lineageTag: 607059bb-4331-561d-8a1d-15cf379817c2
+		summarizeBy: none
+		sourceColumn: char_len
+
+	column review_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 22ffaa44-5021-50ac-b3fb-f2021654c309
+		summarizeBy: none
+		sourceColumn: review_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column created_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: 94a87199-b2c0-5614-ae20-c06f7f3c7f30
+		summarizeBy: none
+		sourceColumn: created_at
+
+	column thank_count
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8803949c-b270-50b9-af77-8f48201d0045
+		summarizeBy: sum
+		sourceColumn: thank_count
+
+	column is_purchased
+		dataType: boolean
+		lineageTag: 4aa5e40a-cb93-57b6-b500-cb57032c5aff
+		summarizeBy: none
+		sourceColumn: is_purchased
+
+	partition fact_reviews = m
+		mode: import
+		source =
+				let
+					Source = PostgreSQL.Database(Server, Database),
+					Data = Source{[Schema="public", Item="fact_reviews"]}[Data],
+					ChangedType = Table.TransformColumnTypes(Data, {
+						{"review_id", type text},
+						{"product_id", type text},
+						{"rating", Int64.Type},
+						{"title", type text},
+						{"content", type text},
+						{"content_clean", type text},
+						{"char_len", Int64.Type},
+						{"review_date", type date},
+						{"created_at", type datetime},
+						{"thank_count", Int64.Type},
+						{"is_purchased", type logical}
+					})
+				in
+					ChangedType
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

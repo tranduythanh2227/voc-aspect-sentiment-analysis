@@ -1,0 +1,76 @@
+table dim_products
+	lineageTag: d0e6c9f9-0b31-5b47-a601-b61d4b5d5b2d
+
+	column product_id
+		dataType: string
+		isKey
+		lineageTag: 5274cc97-d309-57fd-afb7-31c7942e8077
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column product_name
+		dataType: string
+		lineageTag: e1933ae5-257a-507a-b482-bd8a0b566c19
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column brand
+		dataType: string
+		lineageTag: 26e12fe7-cd8e-5208-9d88-6e0848137dd1
+		summarizeBy: none
+		sourceColumn: brand
+
+	column category
+		dataType: string
+		lineageTag: 3aaa36f7-912c-53e0-a9d9-46f7e79d6fb3
+		summarizeBy: none
+		sourceColumn: category
+
+	column sub_category
+		dataType: string
+		lineageTag: 4091d77a-6f4f-5f7e-9dc5-9283e71c9e14
+		summarizeBy: none
+		sourceColumn: sub_category
+
+	column price_vnd
+		dataType: double
+		formatString: #,0
+		lineageTag: 71eb3de4-f71d-504d-97f0-ae256eba4394
+		summarizeBy: none
+		sourceColumn: price_vnd
+
+	column price_tier
+		dataType: string
+		lineageTag: ec5e0486-45c4-5af6-9737-eb5ef1b0b319
+		summarizeBy: none
+		sourceColumn: price_tier
+
+	column updated_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: cfa31dde-04d8-5238-8840-0178a4e02324
+		summarizeBy: none
+		sourceColumn: updated_at
+
+	partition dim_products = m
+		mode: import
+		source =
+				let
+					Source = PostgreSQL.Database(Server, Database),
+					Data = Source{[Schema="public", Item="dim_products"]}[Data],
+					ChangedType = Table.TransformColumnTypes(Data, {
+						{"product_id", type text},
+						{"product_name", type text},
+						{"brand", type text},
+						{"category", type text},
+						{"sub_category", type text},
+						{"price_vnd", type number},
+						{"price_tier", type text},
+						{"updated_at", type datetime}
+					})
+				in
+					ChangedType
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

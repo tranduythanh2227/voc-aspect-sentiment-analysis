@@ -1,0 +1,65 @@
+table dim_date
+	lineageTag: 5359730d-57bc-5072-8743-12f985c14212
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 19b676b2-8ae6-56e4-ab68-7b3b8898951d
+		summarizeBy: none
+		sourceColumn: [Date]
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: c3c305e6-248e-512a-a794-f5c898e6c8ae
+		summarizeBy: none
+		sourceColumn: [Year]
+
+	column YearMonth
+		dataType: string
+		lineageTag: 36868691-1f13-5a1f-8b2a-5d42bb1dc1e5
+		summarizeBy: none
+		sourceColumn: [YearMonth]
+		sortByColumn: YearMonthSort
+
+	column MonthLabel
+		dataType: string
+		lineageTag: cd0d90c1-fba4-52c7-bffd-2efb149fb822
+		summarizeBy: none
+		sourceColumn: [MonthLabel]
+		sortByColumn: YearMonthSort
+
+	column YearMonthSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d1105258-2bf7-5855-b2fc-f0f683ba5cf5
+		summarizeBy: none
+		sourceColumn: [YearMonthSort]
+
+	column IsCompleteMonth
+		dataType: boolean
+		lineageTag: f33d9ae9-ad68-51f3-9457-cbeb41fdb93c
+		summarizeBy: none
+		sourceColumn: [IsCompleteMonth]
+
+	partition dim_date = calculated
+		mode: import
+		source =
+				VAR MinDate = COALESCE(MIN(fact_reviews[review_date]), DATE(2020, 1, 1))
+				VAR MaxDate = COALESCE(MAX(fact_reviews[review_date]), TODAY())
+				VAR LatestMonthStart = DATE(YEAR(MaxDate), MONTH(MaxDate), 1)
+				VAR IsMaxMonthEnd = MaxDate = EOMONTH(MaxDate, 0)
+				RETURN
+					ADDCOLUMNS(
+						CALENDAR(MinDate, MaxDate),
+						"Year", YEAR([Date]),
+						"YearMonth", FORMAT([Date], "YYYY-MM"),
+						"MonthLabel", FORMAT([Date], "MMM YYYY"),
+						"YearMonthSort", YEAR([Date]) * 100 + MONTH([Date]),
+						"IsCompleteMonth", ([Date] < LatestMonthStart) || (IsMaxMonthEnd && [Date] <= MaxDate)
+					)

@@ -1,0 +1,198 @@
+table _Measures
+	lineageTag: d0016616-a94c-5005-aa23-7aa58dc3bad7
+
+	/// Count of valid, non-spam reviews at fact_reviews grain (1 row / review_id).
+	measure 'Total Valid Reviews' = COALESCE(COUNTROWS(fact_reviews), 0)
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: 57cfc657-d6d1-5575-adc5-2c80c3b3701e
+
+	/// Average star rating (1-5) computed strictly at fact_reviews grain to prevent 1:N fan-out.
+	measure 'Avg Rating' = COALESCE(AVERAGE(fact_reviews[rating]), 0)
+		formatString: 0.00
+		displayFolder: Core KPIs
+		lineageTag: 98f78458-c7d1-5321-ab05-9661ec53ec03
+
+	/// Total (review_id, aspect_key) labels stored in vw_fact_review_aspects.
+	measure 'Total Aspect Mentions' = COALESCE(COUNTROWS(vw_fact_review_aspects), 0)
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: 1f162900-c18b-5400-addf-81b98388df2e
+
+	/// Ratio of aspect mentions to distinct valid reviews.
+	measure 'Avg Aspects per Review' = COALESCE(DIVIDE([Total Aspect Mentions], [Total Valid Reviews], 0), 0)
+		formatString: 0.00
+		displayFolder: Core KPIs
+		lineageTag: 7dd74406-39f3-5109-87ad-be138a586b29
+
+	/// Count of aspect mentions labeled Positive.
+	measure 'Positive Aspect Mentions' =
+			COALESCE(
+				CALCULATE(
+					COUNTROWS(vw_fact_review_aspects),
+					vw_fact_review_aspects[sentiment_label] = "Positive"
+				),
+				0
+			)
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: bec0126c-480e-5a49-84bc-c67d9d3ce739
+
+	/// Count of aspect mentions labeled Neutral.
+	measure 'Neutral Aspect Mentions' =
+			COALESCE(
+				CALCULATE(
+					COUNTROWS(vw_fact_review_aspects),
+					vw_fact_review_aspects[sentiment_label] = "Neutral"
+				),
+				0
+			)
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: 720bf662-7a61-5f0d-b75d-e1b50a2d273f
+
+	/// Count of aspect mentions labeled Negative.
+	measure 'Negative Aspect Mentions' =
+			COALESCE(
+				CALCULATE(
+					COUNTROWS(vw_fact_review_aspects),
+					vw_fact_review_aspects[sentiment_label] = "Negative"
+				),
+				0
+			)
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: c785e62d-0920-5abb-b5fe-f2e9d00afe2d
+
+	/// Share of valid reviews mentioning the selected aspect (Ratio of Sums).
+	measure 'Aspect Mention Rate (%)' =
+			VAR MentionedReviews = DISTINCTCOUNT(vw_fact_review_aspects[review_id])
+			VAR ValidReviews = CALCULATE(COUNTROWS(fact_reviews), ALL(dim_aspects))
+			RETURN
+				COALESCE(DIVIDE(MentionedReviews, ValidReviews, 0), 0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Aspect KPIs
+		lineageTag: 94530c78-4d8a-5727-b74d-1043435bca3c
+
+	/// Share of mentions for the selected aspect that carry Negative sentiment.
+	measure 'Aspect Negative Rate (%)' = COALESCE(DIVIDE([Negative Aspect Mentions], [Total Aspect Mentions], 0), 0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Aspect KPIs
+		lineageTag: 692ae90f-053c-5e95-a34e-b3c8e0aca3bd
+
+	/// Share of mentions for the selected aspect that carry Positive sentiment.
+	measure 'Aspect Positive Rate (%)' = COALESCE(DIVIDE([Positive Aspect Mentions], [Total Aspect Mentions], 0), 0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Aspect KPIs
+		lineageTag: 99e7b36e-59fb-5fb3-b8ec-ba5dbc1358f5
+
+	/// Net Sentiment Score ranging from -100 to +100: (% Positive - % Negative) * 100.
+	measure 'Net Sentiment Score (NSS)' =
+			VAR PosRate = [Aspect Positive Rate (%)]
+			VAR NegRate = [Aspect Negative Rate (%)]
+			RETURN
+				IF([Total Aspect Mentions] = 0, 0, (PosRate - NegRate) * 100)
+		formatString: +0.00;-0.00;0.00
+		displayFolder: Aspect KPIs
+		lineageTag: 2016a5c9-b40b-59a5-b296-7ecbaa10f4bc
+
+	/// Distinct valid reviews containing at least one Negative aspect label (Dual-Fact via TREATAS).
+	measure 'Negative Review Count' =
+			VAR NegIds = CALCULATETABLE(VALUES(vw_fact_review_aspects[review_id]), vw_fact_review_aspects[sentiment_label] = "Negative")
+			RETURN
+				COALESCE(CALCULATE(COUNTROWS(fact_reviews), TREATAS(NegIds, fact_reviews[review_id])), 0)
+		formatString: #,0
+		displayFolder: Risk & Impact
+		lineageTag: f94f0fda-3077-5b92-bbed-5fc9376f0dc3
+
+	/// Share of valid reviews containing at least one Negative aspect complaint.
+	measure 'Negative Review Rate (%)' = COALESCE(DIVIDE([Negative Review Count], [Total Valid Reviews], 0), 0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Risk & Impact
+		lineageTag: 837e657e-f4f0-506a-ab4d-75c3ead5e344
+
+	/// Average star rating among reviews complaining negatively about the selected aspect.
+	measure 'Avg Rating (With Complaint)' =
+			VAR NegIds = CALCULATETABLE(VALUES(vw_fact_review_aspects[review_id]), vw_fact_review_aspects[sentiment_label] = "Negative")
+			RETURN
+				CALCULATE(AVERAGE(fact_reviews[rating]), TREATAS(NegIds, fact_reviews[review_id]))
+		formatString: 0.00
+		displayFolder: Risk & Impact
+		lineageTag: 9339ee73-7144-5d5a-a1a0-cf01253f6e79
+
+	/// Average star rating among reviews without a Negative complaint on the selected aspect.
+	measure 'Avg Rating (No Complaint)' =
+			VAR NegIds = CALCULATETABLE(VALUES(vw_fact_review_aspects[review_id]), vw_fact_review_aspects[sentiment_label] = "Negative")
+			VAR NonNegReviews = EXCEPT(VALUES(fact_reviews[review_id]), NegIds)
+			RETURN
+				CALCULATE(AVERAGE(fact_reviews[rating]), TREATAS(NonNegReviews, fact_reviews[review_id]))
+		formatString: 0.00
+		displayFolder: Risk & Impact
+		lineageTag: f92965f8-6b6b-5023-9117-c73ed0e27344
+
+	/// Star rating difference between reviews complaining about an aspect vs non-complaining reviews (grain-safe).
+	measure 'Rating Gap (Impact)' =
+			VAR WithComp = [Avg Rating (With Complaint)]
+			VAR WithoutComp = [Avg Rating (No Complaint)]
+			RETURN
+				IF(ISBLANK(WithComp) || ISBLANK(WithoutComp), 0, WithComp - WithoutComp)
+		formatString: +0.00;-0.00;0.00
+		displayFolder: Risk & Impact
+		lineageTag: 5bf8ed07-21c0-51ad-a51f-5769f062d3a7
+
+	/// High-rated (4-5 star) reviews that still contain at least one Negative aspect complaint.
+	measure 'Hidden Complaint Count (4-5 Star)' =
+			VAR NegIds = CALCULATETABLE(VALUES(vw_fact_review_aspects[review_id]), vw_fact_review_aspects[sentiment_label] = "Negative")
+			RETURN
+				COALESCE(CALCULATE(COUNTROWS(fact_reviews), fact_reviews[rating] >= 4, TREATAS(NegIds, fact_reviews[review_id])), 0)
+		formatString: #,0
+		displayFolder: Risk & Impact
+		lineageTag: 52ea203a-92b5-5516-88c3-205256520420
+
+	/// Specific non-Other aspect with the highest negative mention volume in current filter context.
+	measure 'Top Pain Point Aspect' =
+			VAR Ranked =
+				ADDCOLUMNS(
+					FILTER(ALLSELECTED(dim_aspects[aspect_label], dim_aspects[aspect_key]), dim_aspects[aspect_key] <> "Other"),
+					"NegCnt", CALCULATE([Negative Aspect Mentions])
+				)
+			VAR TopRow = TOPN(1, Ranked, [NegCnt], DESC, dim_aspects[aspect_label], ASC)
+			RETURN
+				COALESCE(MAXX(TopRow, dim_aspects[aspect_label]), "None")
+		displayFolder: Risk & Impact
+		lineageTag: 2ed82fbf-99a6-5105-b9c8-43fdfa937f21
+
+	/// Executive header indicator showing observed review date coverage and SKU count.
+	measure 'Data Coverage Label' =
+			VAR MinDt = FORMAT(MIN(fact_reviews[review_date]), "yyyy-mm-dd")
+			VAR MaxDt = FORMAT(MAX(fact_reviews[review_date]), "yyyy-mm-dd")
+			VAR Skus = DISTINCTCOUNT(fact_reviews[product_id])
+			RETURN
+				"Coverage: " & MinDt & " to " & MaxDt & "  |  " & FORMAT(Skus, "#,0") & " SKUs"
+		displayFolder: UX & Metadata
+		lineageTag: 92a9799b-7dce-53c3-bdfd-d5a0bd5a1e0e
+
+	/// WCAG AA accessible text color helper for Net Sentiment Score values.
+	measure 'NSS Font Color' =
+			VAR Val = [Net Sentiment Score (NSS)]
+			RETURN
+				SWITCH(TRUE(), Val < -20, "#991B1B", Val > 20, "#166534", "#334155")
+		displayFolder: Conditional Formatting
+		lineageTag: 4a5be22a-6c0d-5e37-a910-fbceeec43984
+
+	column _
+		dataType: string
+		isHidden
+		lineageTag: bfdbd6c6-7ae4-58e6-ba7d-c57f0dd2a088
+		summarizeBy: none
+		sourceColumn: _
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [_ = text], {})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

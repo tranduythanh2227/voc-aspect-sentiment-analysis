@@ -1,0 +1,14 @@
+{
+  "name": "VoCMonitorTheme",
+  "dataColors": [
+    "#0F4C81",
+    "#1B9E77",
+    "#D97706",
+    "#B91C1C",
+    "#64748B",
+    "#3B82F6"
+  ],
+  "background": "#F5F6F8",
+  "foreground": "#1B2A4A",
+  "tableAccent": "#0F4C81"
+}
