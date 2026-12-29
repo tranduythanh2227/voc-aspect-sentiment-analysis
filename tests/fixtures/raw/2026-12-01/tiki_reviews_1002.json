@@ -1,0 +1,43 @@
+{
+  "source": "tiki_v2_reviews",
+  "product_id": "1002",
+  "fetched_at_utc": "2026-12-29T00:00:00+00:00",
+  "reported_total": 3,
+  "fetched_count": 3,
+  "rating_summary": {},
+  "reviews": [
+    {
+      "id": 6,
+      "product_id": 1002,
+      "rating": 1,
+      "title": "Rất không hài lòng",
+      "content": "Tai nghe bị rè lỗi, nhắn tin bảo hành không trả lời",
+      "created_at": 1762300800,
+      "thank_count": 5,
+      "comment_count": 0,
+      "customer_id": 16
+    },
+    {
+      "id": 7,
+      "product_id": 1002,
+      "rating": 3,
+      "title": "Bình thường",
+      "content": "Âm thanh bình thường, tạm ổn trong tầm giá này",
+      "created_at": 1764720000,
+      "thank_count": 0,
+      "comment_count": 0,
+      "customer_id": 17
+    },
+    {
+      "id": 8,
+      "product_id": 1002,
+      "rating": 5,
+      "title": "Cực kì hài lòng",
+      "content": "Rất thích luôn, mua lần hai rồi",
+      "created_at": 1764806400,
+      "thank_count": 0,
+      "comment_count": 0,
+      "customer_id": 18
+    }
+  ]
+}

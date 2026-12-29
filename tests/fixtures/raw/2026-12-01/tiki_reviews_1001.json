@@ -1,0 +1,76 @@
+{
+  "source": "tiki_v2_reviews",
+  "product_id": "1001",
+  "fetched_at_utc": "2026-12-29T00:00:00+00:00",
+  "reported_total": 6,
+  "fetched_count": 6,
+  "rating_summary": {},
+  "reviews": [
+    {
+      "id": 1,
+      "product_id": 1001,
+      "rating": 5,
+      "title": "Cực kì hài lòng",
+      "content": "Sp dùng rất tốt, pin bền nhưng giao hàng hơi chậm",
+      "created_at": 1761955200,
+      "thank_count": 3,
+      "comment_count": 0,
+      "customer_id": 11
+    },
+    {
+      "id": 2,
+      "product_id": 1001,
+      "rating": 2,
+      "title": "Không hài lòng",
+      "content": "Hộp móp rách, đóng gói sơ sài quá",
+      "created_at": 1762041600,
+      "thank_count": 1,
+      "comment_count": 0,
+      "customer_id": 12
+    },
+    {
+      "id": 3,
+      "product_id": 1001,
+      "rating": 5,
+      "title": "Cực kì hài lòng",
+      "content": "",
+      "created_at": 1762128000,
+      "thank_count": 0,
+      "comment_count": 0,
+      "customer_id": 13
+    },
+    {
+      "id": 4,
+      "product_id": 1001,
+      "rating": 5,
+      "title": "Cực kì hài lòng",
+      "content": "Hình ảnh chỉ mang tính chất nhận xu thôi mọi người",
+      "created_at": 1762214400,
+      "thank_count": 0,
+      "comment_count": 0,
+      "customer_id": 14
+    },
+    {
+      "id": 5,
+      "product_id": 1001,
+      "rating": 4,
+      "title": "Hài lòng",
+      "content": "Giá hợp lý, đáng tiền, ship nhanh cực kỳ",
+      "created_at": 1764633600,
+      "thank_count": 2,
+      "comment_count": 0,
+      "customer_id": 15
+    },
+    {
+      "id": 1,
+      "product_id": 1001,
+      "rating": 5,
+      "title": "Cực kì hài lòng",
+      "content": "Sp dùng rất tốt, pin bền nhưng giao hàng hơi chậm",
+      "created_at": 1761955200,
+      "thank_count": 3,
+      "comment_count": 0,
+      "customer_id": 11
+    }
+  ]
+}
