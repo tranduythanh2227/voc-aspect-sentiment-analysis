@@ -1,0 +1,73 @@
+# Configuration for Voice of Customer (VoC) & ABSA Pipeline
+# All paths are relative to the repository root; secrets come from environment variables.
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  catalog_file: "data/external/product_catalog.csv"
+  teencode_file: "data/external/teencode_dict.json"
+  ground_truth_file: "data/external/ground_truth_sample.csv"
+  schema_sql: "sql/schema.sql"
+  analytics_views_sql: "sql/analytics_views.sql"
+  outputs_dir: "outputs"
+  charts_dir: "outputs/charts"
+  images_dir: "images"
+  summary_json: "outputs/summary.json"
+  run_summary_json: "outputs/run_summary.json"
+  validation_report_json: "outputs/validation_report.json"
+  runs_csv: "outputs/runs.csv"
+  pipeline_log: "outputs/pipeline.log"
+
+http:
+  base_url: "https://tiki.vn/api/v2/reviews"
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.0
+  rate_limit_sec: 0.3
+  page_size: 20
+  max_reviews_per_sku: 500
+  user_agent: >-
+    Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+    AppleWebKit/537.36 (KHTML, like Gecko)
+    Chrome/125.0.0.0 Safari/537.36
+
+data_quality:
+  min_char_len: 5
+  required_columns:
+    - "review_id"
+    - "product_id"
+    - "rating"
+    - "content"
+    - "created_at"
+  core_non_null_columns:
+    - "review_id"
+    - "product_id"
+    - "rating"
+    - "created_at"
+
+aspects:
+  - "Product_Quality"
+  - "Delivery_Shipping"
+  - "Packaging"
+  - "Price_Value"
+  - "Customer_Service"
+  - "Other"
+
+sentiments:
+  - "Positive"
+  - "Neutral"
+  - "Negative"
+
+modeling:
+  random_seed: 42
+  n_splits: 5
+  macro_f1_gate: 0.80
+  tfidf_max_features: 2500
+
+analytics:
+  price_tiers:
+    budget_max_vnd: 300000
+    midrange_max_vnd: 1000000
+
+logging:
+  level: "INFO"

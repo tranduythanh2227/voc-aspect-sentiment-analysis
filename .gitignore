@@ -1,0 +1,42 @@
+# Internal AI workspace config & root handoff (never push to public repo)
+.agents/
+.locked.json
+GEMINI.md
+handoff_context.md
+skills-lock.json
+
+# Secrets & environment variables
+.env
+*.env
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Raw & processed data (keep .gitkeep; track small data/external/ explicitly)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Local run logs & temporary chart exports (tracked portfolio charts live in images/)
+outputs/pipeline.log
+outputs/charts/
+
+# Power BI local caches & binary packages (commit .pbip TMDL/PBIR instead)
+**/.pbi/
+*.abf
+*.pbix
+*.pbix.tmp
+
+# OS & IDE artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
