@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "p2_v02_slicer_brand",
   "position": {
     "x": 708,
@@ -8,11 +8,6 @@
     "width": 134,
     "height": 64,
     "tabOrder": 2000
-  },
-  "syncGroup": {
-    "groupName": "sync_brand",
-    "fieldChanges": true,
-    "filterChanges": true
   },
   "visual": {
     "visualType": "slicer",
@@ -214,6 +209,11 @@
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "sync_brand",
+      "fieldChanges": true,
+      "filterChanges": true
     }
   }
 }
