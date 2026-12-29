@@ -35,6 +35,10 @@ class PostgresLoader:
             raise DatabaseLoadError(
                 "DATABASE_URL is not set. Copy .env.example to .env and configure PostgreSQL."
             )
+        if resolved.startswith("postgresql://"):
+            resolved = resolved.replace("postgresql://", "postgresql+psycopg2://", 1)
+        elif resolved.startswith("postgres://"):
+            resolved = resolved.replace("postgres://", "postgresql+psycopg2://", 1)
         self._database_url = resolved
         self._engine: Engine | None = None
 
