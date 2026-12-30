@@ -38,4 +38,4 @@ Review-grain KPIs impacted by aspect complaints (`Negative Review Count`, `Ratin
 - **GitHub-readable PDF:** *File → Export → Export to PDF* saved to `powerbi/screenshots/VoC_ABSA_Monitor.pdf`.
 - **Screenshots:** Capture `star_schema.png`, `page1_overview_matrix.png`, and `page2_brand_verbatim.png` into `powerbi/screenshots/`.
 
-> **Note:** On a fresh Git clone before clicking Refresh in Desktop, `.pbip` contains definitions only (no embedded data cache). Run `python sql/reconciliation_check.sql` after load and confirm `0.00` variance across `Total Valid Reviews`, `Avg Rating`, and `Total Aspect Mentions`.
+> **Note:** On a fresh Git clone before clicking Refresh in Desktop, `.pbip` contains definitions only (no embedded data cache). Run `psql -d voc_absa -f sql/reconciliation_check.sql` after load and confirm `0.00` variance across `Total Valid Reviews`, `Avg Rating`, and `Total Aspect Mentions`.

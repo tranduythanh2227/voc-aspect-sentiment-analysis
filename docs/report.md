@@ -19,7 +19,7 @@
 - **Insight:** Monitoring headline Star Rating alone masks early fulfillment and packaging erosion before it tips ratings to 1–3★.
 - **Recommendation & KPI:** Trigger automated Operations/Packaging alerts whenever `Hidden Complaint Count (4-5 Star)` rises `>= 20%` WoW on any SKU. Guardrail: monitor 1–3★ conversion rate on flagged SKUs.
 
-## BQ2: Negative Complaint Share in 1–3 Star Reviews
+## BQ2: Negative Complaint Share in 1-3 Star Reviews
 
 - **Fact:** `647` valid reviews are rated 1–3★ (`1★: 307`, `2★: 126`, `3★: 214`), producing negative aspect complaints across all 6 aspects.
 - **Finding:** `Product_Quality` dominates low-star complaints (**59.01%**), followed by `Delivery_Shipping` (**14.79%**), `Customer_Service` (**10.79%**), `Packaging` (**7.55%**), `Price_Value` (**4.01%**), and `Other` (**3.85%**).

@@ -754,7 +754,9 @@ class HybridABSALabeler:
         # 2. Aspect-Conditioned Sentiment Classifier (clause + full TF-IDF + linguistic features)
         ctx_inputs = [
             f"__aspect_{str(r.aspect_key).lower()}__ "
-            f"{_extract_aspect_context(str(r.content_clean), str(r.aspect_key), self.specific_aspects)}"
+            f"{_extract_aspect_context(
+                str(r.content_clean), str(r.aspect_key), self.specific_aspects
+            )}"
             for r in gt_df.itertuples(index=False)
         ]
         full_inputs = [str(r.content_clean) for r in gt_df.itertuples(index=False)]
@@ -830,7 +832,9 @@ class HybridABSALabeler:
 
         ctx_inputs = [
             f"__aspect_{str(r.aspect_key).lower()}__ "
-            f"{_extract_aspect_context(str(r.content_clean), str(r.aspect_key), self.specific_aspects)}"
+            f"{_extract_aspect_context(
+                str(r.content_clean), str(r.aspect_key), self.specific_aspects
+            )}"
             for r in pairs_df.itertuples(index=False)
         ]
         full_inputs = [str(r.content_clean) for r in pairs_df.itertuples(index=False)]
